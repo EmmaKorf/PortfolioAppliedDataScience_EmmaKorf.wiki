@@ -6,8 +6,8 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
    *  [Datacamp accomplishments](#datacamp)
    *  [Jupyter accomplishments](#jupyter)
 *  [Communication](#communication)
-  *  [Feedback](#feedback)
-  *  [Presentations](#presentations)
+   *  [Feedback](#feedback)
+   *  [Presentations](#presentations)
 *  [Another paragraph](#paragraph2)
 
 ## Personal progress <a name="personal_progress"></a>
