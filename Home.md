@@ -3,13 +3,13 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
 
 # Table of contents
 1. [Personal progress](#personal_progress)
-  * [Datacamp accomplishments](#Datacamp)
+  1. [Datacamp accomplishments](#Datacamp)
   2. [Jupyter accomplishments](#Jupyter)
 2. [Paragraph](#paragraph1)
   1. [Sub paragraph](#subparagraph1)
 3. [Another paragraph](#paragraph2)
 
-## Personal 
+## Personal progress <a name="personal_progress"></a>
 
 ### Datacamp accomplishments <a name="Datacamp"></a>
 All the mandatory courses, advised courses and some extra courses that interest me are completed.  
