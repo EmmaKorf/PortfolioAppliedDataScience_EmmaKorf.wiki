@@ -3,8 +3,8 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
 
 # Table of contents
 *  [Personal progress](#personal_progress)
-  *  [Datacamp accomplishments](#Datacamp)
-  *  [Jupyter accomplishments](#Jupyter)
+   *  [Datacamp accomplishments](#Datacamp)
+   *  [Jupyter accomplishments](#Jupyter)
 * [Paragraph](#paragraph1)
   * [Sub paragraph](#subparagraph1)
 * [Another paragraph](#paragraph2)
