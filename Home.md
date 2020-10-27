@@ -34,4 +34,5 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 ## Communication <a name="communication"></a>
 
 ### Feedback <a name="feedback"></a>
+Feedback received from groupmembers.
 
