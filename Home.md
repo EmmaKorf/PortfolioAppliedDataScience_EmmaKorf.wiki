@@ -19,7 +19,9 @@ All the mandatory courses, advised courses and some extra courses that interest 
 
 ### Jupyter accomplishments <a name="Jupyter"></a>
 All the tutorial exercises are completed, and I took a screenshot per lessons proof.
+Week 1: screenshot of L1.3 Polynomial Regression
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L1.3_PolynomialRegression.png)
+Week 2: screenshot of L2.4 SGDRegressor Multivariate
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L2.4_SGDRegressorMultivariate.png)
 
 ### Paragraph <a name="paragraph1"></a>
