@@ -7,7 +7,7 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
   1. [Sub paragraph](#subparagraph1)
 3. [Another paragraph](#paragraph2)
 
-### Datacamp <a name="Datacamp"></a>
+### Datacamp accomplishments <a name="Datacamp"></a>
 All the mandatory courses, advised courses and some extra courses that interest me are completed.  
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof2.png)
