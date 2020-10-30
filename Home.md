@@ -73,7 +73,8 @@ If you would like to review the whole plan of attack, including the parts my gro
 ## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
 #### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
-In the understanding code 
+In the understanding code Euler angles for two categories are calculated for the movement abduction, AB. These Euler angles are added to the initial data frame and plotted in subplots. The Euler angles are constructed by multiplying yaw1, pitch and finally yaw2. All these different rotation angles are plotted separately from each other, for all the patients in each category. The patients with a frame count greater than 200 were excluded from these graphs, because it distorts the information in the plots with significantly lower amounts of frames. 
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel3.png)
