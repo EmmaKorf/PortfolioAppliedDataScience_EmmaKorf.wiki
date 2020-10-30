@@ -1,6 +1,5 @@
 Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
 
-
 # Table of contents
 *  [Personal progress](#personal_progress)
    *  [Datacamp accomplishments](#datacamp)
@@ -19,7 +18,6 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
    *  [Rotation matrices](#rotation_matrices)
       *  [Plotting Euler angles (Z1, X, Z2) left for two categories](#code_eul_z1xz2_left)
       *  [Results plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
-
 
 ## Personal progress <a name="personal_progress"></a>
 ### Datacamp accomplishments <a name="datacamp"></a>
