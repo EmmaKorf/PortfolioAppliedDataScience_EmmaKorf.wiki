@@ -49,10 +49,11 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 
 ### Presentations <a name="presentations"></a>
 #### Public presentation week 4 <a name="public_pres_4"><a/>
+In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
 #### Presentation week ? <a name="pres_?"><a/>
 #### Presentation week ?? <a name="pres_??><a/>
 
-## Written code and results <a name="written_code_and_results
+## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
 #### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel1.png)
