@@ -13,6 +13,8 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Public presentation week 4](#public_pres_4)
       *  [Presentation week ?](#pres_?)
       *  [Presentation week ??](#pres_??)
+*  [Paperwork](#paperwork)
+   *  [Plan of Attack](#poa)
 *  [Written code and results](#written_code_and_results)
    *  [Rotation matrices](#rotation_matrices)
       *  [Plotting Euler angles (Z1, X, Z2) left for two categories](#code_eul_z1xz2_left)
@@ -60,6 +62,12 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
 #### Presentation week ? <a name="pres_?"><a/>
 #### Presentation week ?? <a name="pres_??"><a/>
+
+## Paperwork <a name="paperwork"><a/>
+### Plan of attack <a name="poa"><a/>
+#### Challenge and cause
+When making the plan of attack, we divided the parts of the document over each group member. I volunteered to write the challenge and the cause for the project. I added an image of these parts down below. If you would like to review the whole plan of attack, including the parts my group members wrote, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx).
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/challenge%20and%20cause.png)
 
 ## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
