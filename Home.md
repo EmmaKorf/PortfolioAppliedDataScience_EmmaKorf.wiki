@@ -75,6 +75,7 @@ If you would like to review the whole plan of attack, including the parts my gro
 ## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
 #### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
+In the understanding code 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel3.png)
