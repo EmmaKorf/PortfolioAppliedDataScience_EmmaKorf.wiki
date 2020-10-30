@@ -40,14 +40,26 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 ## Communication <a name="communication"></a>
 ### Feedback <a name="feedback"></a>
 #### Received feedback from groupmembers <a name="received_fb"></a>
-
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
 #### Given feedback for groupmembers <a name="given_fb"></a>
+##### Feedback for myself
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
+##### Feedback for Jasmijn
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_jasmijn.png)
+##### Feedback for Donna
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_donna.png)
+##### Feedback for Beau
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_beau.png)
+##### Feedback for Danny
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_danny.png)
+##### Feedback for Tim
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_tim.png)
 
 ### Presentations <a name="presentations"></a>
 #### Public presentation week 4 <a name="public_pres_4"><a/>
 In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
 #### Presentation week ? <a name="pres_?"><a/>
-#### Presentation week ?? <a name="pres_??><a/>
+#### Presentation week ?? <a name="pres_??"><a/>
 
 ## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
