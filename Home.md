@@ -7,8 +7,17 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
    *  [Jupyter accomplishments](#jupyter)
 *  [Communication](#communication)
    *  [Feedback](#feedback)
+      *  [Received feedback from groupmembers](#received_fb)
+      *  [Given feedback for groupmembers](#given_fb)
    *  [Presentations](#presentations)
-*  [Another paragraph](#paragraph2)
+      *  [Public presentation week 4](#public_pres_4)
+      *  [Presentation week ?](#pres_?)
+      *  [Presentation week ??](#pres_??)
+*  [Written code and results](#written_code_and_results)
+   *  [Rotation matrices](#rotation_matrices)
+      *  [Plotting Euler angles (Z1, X, Z2) left for two categories](#code_eul_z1xz2_left)
+      *  [Results plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
+
 
 ## Personal progress <a name="personal_progress"></a>
 
@@ -34,5 +43,25 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 ## Communication <a name="communication"></a>
 
 ### Feedback <a name="feedback"></a>
-Feedback received from groupmembers.
+#### Received feedback from groupmembers <a name="received_fb"></a>
+
+#### Given feedback for groupmembers <a name="given_fb"></a>
+
+### Presentations <a name="presentations"></a>
+#### Public presentation week 4 <a name="public_pres_4"><a/>
+#### Presentation week ? <a name="pres_?"><a/>
+#### Presentation week ?? <a name="pres_??><a/>
+
+## Written code and results <a name="written_code_and_results
+### Rotation matrices <a name="rotation_matrices"></a>
+#### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel2.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel3.png)
+
+#### Results plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_X.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z2.png)
+
 
