@@ -94,6 +94,10 @@ Tim and Jasmijn were given the assignment to provide insight in were the anomali
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel6.png)
 
 ##### Results of plotting the symmetry of the rotation in the shoulders <a name="res_sym_rot_shoulder"><a/>
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c1_p1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c2_p5.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c3_p5.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c4_p2.png)
 
 #### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
 In the understanding code Euler angles for two categories are calculated for the movement abduction, AB. These Euler angles are added to the initial data frame and plotted in subplots. The Euler angles are constructed by multiplying yaw1, pitch and finally yaw2. All these different rotation angles are plotted separately from each other, for all the patients in each category. The patients with a frame count greater than 200 were excluded from these graphs, because it distorts the information in the plots with significantly lower amounts of frames. 
