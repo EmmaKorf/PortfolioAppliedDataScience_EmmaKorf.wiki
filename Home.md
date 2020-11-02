@@ -14,6 +14,7 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Presentation week ??](#pres_??)
 *  [Paperwork](#paperwork)
    *  [Plan of Attack](#poa)
+   *  [Documentation of essence features of 'AB'](#essence_AB)
 *  [Written code and results](#written_code_and_results)
    *  [Rotation matrices](#rotation_matrices)
       *  [Plotting the symmetry of the rotation in the shoulders](#code_sym_rot_shoulder)
@@ -71,6 +72,8 @@ When making the plan of attack, we divided the parts of the document over each g
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/challenge%20and%20cause.png)
 #### Entire plan of attack
 If you would like to review the whole plan of attack, including the parts my group members wrote, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx).
+
+### Documentation of essence features of 'AB' <a name="essence_AB"><a/>
 
 ## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
