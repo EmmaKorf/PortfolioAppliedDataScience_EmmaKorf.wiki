@@ -14,7 +14,7 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Presentation week ??](#pres_??)
 *  [Paperwork](#paperwork)
    *  [Plan of Attack](#poa)
-   *  [Documentation anomilies in the dataset](#doc_anomilies)
+   *  [Documentation anomalies in the dataset](#doc_anomalies)
    *  [Documentation of essence features of 'AB'](#essence_AB)
 *  [Written code and results](#written_code_and_results)
    *  [Rotation matrices](#rotation_matrices)
@@ -73,7 +73,9 @@ When making the plan of attack, we divided the parts of the document over each g
 #### Entire plan of attack
 If you would like to review the whole plan of attack, including the parts my group members wrote, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx).
 
-### Documentation anomilies in the dataset <a name="doc_anomilies"><a/>
+### Documentation anomalies in the dataset <a name="doc_anomalies"><a/>
+Tim and Jasmijn were given the assignment to provide insight in were the anomalies in the dataset are. They did this by building some code and typing the results somewhere in the comments of that code. To provide some more oversight, I took a look at the code and formulated the anomalies properly. I took a screenshot of the document I made and added in the Teams files.
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/documentation%20anomilies%20in%20dataset.png)
 
 ### Documentation of essence features of 'AB' <a name="essence_AB"><a/>
 
