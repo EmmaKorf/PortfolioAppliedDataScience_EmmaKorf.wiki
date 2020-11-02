@@ -16,8 +16,10 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
    *  [Plan of Attack](#poa)
 *  [Written code and results](#written_code_and_results)
    *  [Rotation matrices](#rotation_matrices)
+      *  [Plotting the symmetry of the rotation in the shoulders](#code_sym_rot_shoulder)
+         *  [Results of plotting the symmetry of the rotation in the shoulders](#res_sym_rot_shoulder)
       *  [Plotting Euler angles (Z1, X, Z2) left for two categories](#code_eul_z1xz2_left)
-      *  [Results plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
+         *  [Results plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
 
 ## Personal progress <a name="personal_progress"></a>
 ### Datacamp accomplishments <a name="datacamp"></a>
@@ -72,14 +74,19 @@ If you would like to review the whole plan of attack, including the parts my gro
 
 ## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
+#### Plotting the symmetry of the rotation in the shoulders <a name="code_sym_rot_shoulder"><a/>
+
+##### Results of plotting the symmetry of the rotation in the shoulders <a name="res_sym_rot_shoulder"><a/>
+
 #### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
 In the understanding code Euler angles for two categories are calculated for the movement abduction, AB. These Euler angles are added to the initial data frame and plotted in subplots. The Euler angles are constructed by multiplying yaw1, pitch and finally yaw2. All these different rotation angles are plotted separately from each other, for all the patients in each category. The patients with a frame count greater than 200 were excluded from these graphs, because it distorts the information in the plots with significantly lower amounts of frames. 
+I was the one that wrote this program, with Danny helping by talking me through building the code and assisting by explaining his vision for components of the code and researching some functions.
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel3.png)
 
-#### Results plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
+##### Results plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_X.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z2.png)
