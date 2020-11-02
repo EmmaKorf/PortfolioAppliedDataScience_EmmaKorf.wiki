@@ -68,8 +68,8 @@ In week four of the minor the first public presentations were given. I gave the 
 ## Paperwork <a name="paperwork"><a/>
 ### Plan of attack <a name="poa"><a/>
 #### Challenge and cause
-
 When making the plan of attack, we divided the parts of the document over each group member. I volunteered to write the challenge and the cause for the project. I added an image of these parts down below. 
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/challenge%20and%20cause.png)
 #### Entire plan of attack
 If you would like to review the whole plan of attack, including the parts my group members wrote, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx).
@@ -86,6 +86,7 @@ Tim and Jasmijn were given the assignment to provide insight in were the anomali
 ### Rotation matrices <a name="rotation_matrices"></a>
 #### Plotting the symmetry of the rotation in the shoulders <a name="code_sym_rot_shoulder"><a/>
 Danny and I worked on writing code to plot the symmetry of rotation in the shoulder blades, per rotation (Z1, X, Z2). We specifically looked at the abduction movement, because there is a clear range of heights of the wrists where the shoulder blades should start to move.  I assisted Danny by researching information, watching along as he programmed, gave my insights and opinion and asked for explanation if I didn't understand a part of the code. Danny did the writing itself and most of the building of the code, because I have some trouble with that. It helped to look at his approach and the next time we program together, I will do the actual programming and building the code to apply what I learned.The written code is added in screenshots below.
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel3.png)
