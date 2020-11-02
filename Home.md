@@ -14,6 +14,7 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Presentation week ??](#pres_??)
 *  [Paperwork](#paperwork)
    *  [Plan of Attack](#poa)
+   *  [Documentation anomilies in the dataset](#doc_anomilies)
    *  [Documentation of essence features of 'AB'](#essence_AB)
 *  [Written code and results](#written_code_and_results)
    *  [Rotation matrices](#rotation_matrices)
@@ -68,10 +69,11 @@ In week four of the minor the first public presentations were given. I gave the 
 ### Plan of attack <a name="poa"><a/>
 #### Challenge and cause
 When making the plan of attack, we divided the parts of the document over each group member. I volunteered to write the challenge and the cause for the project. I added an image of these parts down below. 
-
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/challenge%20and%20cause.png)
 #### Entire plan of attack
 If you would like to review the whole plan of attack, including the parts my group members wrote, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx).
+
+### Documentation anomilies in the dataset <a name="doc_anomilies"><a/>
 
 ### Documentation of essence features of 'AB' <a name="essence_AB"><a/>
 
