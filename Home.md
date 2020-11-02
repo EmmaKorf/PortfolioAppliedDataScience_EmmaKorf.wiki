@@ -68,6 +68,7 @@ In week four of the minor the first public presentations were given. I gave the 
 ## Paperwork <a name="paperwork"><a/>
 ### Plan of attack <a name="poa"><a/>
 #### Challenge and cause
+
 When making the plan of attack, we divided the parts of the document over each group member. I volunteered to write the challenge and the cause for the project. I added an image of these parts down below. 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/challenge%20and%20cause.png)
 #### Entire plan of attack
@@ -78,6 +79,7 @@ Tim and Jasmijn were given the assignment to provide insight in were the anomali
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/documentation%20anomilies%20in%20dataset.png)
 
 ### Documentation of essence features of 'AB' <a name="essence_AB"><a/>
+
 
 ## Written code and results <a name="written_code_and_results"><a/>
 ### Rotation matrices <a name="rotation_matrices"></a>
@@ -104,5 +106,3 @@ I was the one that wrote this program, with Danny helping by talking me through 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_X.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z2.png)
-
-
