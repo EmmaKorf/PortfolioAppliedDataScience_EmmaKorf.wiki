@@ -28,39 +28,39 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
             *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
 
 ## Personal progress <a name="personal_progress"></a>
-### Datacamp accomplishments <a name="datacamp"></a>
+> ### Datacamp accomplishments <a name="datacamp"></a>
 All the mandatory courses, advised courses and some extra courses that interest me are completed.  
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof3.png)
 
-### Jupyter accomplishments <a name="jupyter"></a>
+> ### Jupyter accomplishments <a name="jupyter"></a>
 All the tutorial exercises are completed, and I took a screenshot per lessons as proof.
-#### Week 1: screenshot of L1.3 Polynomial Regression
+> #### Week 1: screenshot of L1.3 Polynomial Regression
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L1.3_PolynomialRegression.png)
-#### Week 2: screenshot of L2.4 SGDRegressor Multivariate
+> #### Week 2: screenshot of L2.4 SGDRegressor Multivariate
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L2.4_SGDRegressorMultivariate.png)
-#### Week 3:
-#### Week 4:
-#### Week 5:
+> #### Week 3:
+> #### Week 4:
+> #### Week 5:
 
 
 ## Communication <a name="communication"></a>
-### Feedback <a name="feedback"></a>
-#### Received feedback from groupmembers <a name="received_fb"></a>
+> ### Feedback <a name="feedback"></a>
+> #### Received feedback from groupmembers <a name="received_fb"></a>
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
-#### Given feedback for groupmembers <a name="given_fb"></a>
-##### Feedback for myself
+> #### Given feedback for groupmembers <a name="given_fb"></a>
+> ##### Feedback for myself
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
-##### Feedback for Jasmijn
+> ##### Feedback for Jasmijn
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_jasmijn.png)
-##### Feedback for Donna
+> ##### Feedback for Donna
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_donna.png)
-##### Feedback for Beau
+> ##### Feedback for Beau
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_beau.png)
-##### Feedback for Danny
+> ##### Feedback for Danny
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_danny.png)
-##### Feedback for Tim
+> ##### Feedback for Tim
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_tim.png)
 
 ### Presentations <a name="presentations"></a>
