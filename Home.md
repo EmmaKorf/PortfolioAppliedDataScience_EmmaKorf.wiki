@@ -171,19 +171,31 @@ The result of plotting the rotations for Z1, X and Z2 individually per person is
 
 </details>
 
-<a name="rotation_matrices"></a>
 ### Search for features <a name="search_features"></a>
 #### Position, velocity and acceleration <a name="p_v_a"></a>
 ##### Code for plotting position, velocity and acceleration <a name="code_p_v_a"></a>
+
+<details>
+   <summary>Click here to view screenshots of the code</summary>
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code3.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code4.png)
 
+</details>
+
 ###### Results of plotting position, velocity and acceleration <a name= "res_p_v_a"></a>
+
+<details>
+   <summary>Click here to view results of the code above</summary>
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat1_pat1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat2_pat19.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat3_pat12.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat4_pat1.png)
+
+</details>
+
+
+
