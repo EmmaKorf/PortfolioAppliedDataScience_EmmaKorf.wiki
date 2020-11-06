@@ -21,11 +21,11 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Plotting the symmetry of the rotation in the shoulders](#code_sym_rot_shoulder)
          *  [Results of plotting the symmetry of the rotation in the shoulders](#res_sym_rot_shoulder)
       *  [Plotting Euler angles (Z1, X, Z2) left for two categories](#code_eul_z1xz2_left)
-         *  [Results plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
+         *  [Results of plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
    *  [Search for features](#search_features)
       *  [Position, velocity and acceleration](#p_v_a)
          *  [Code for plotting position, velocity and acceleration](#code_p_v_a)
-            *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
+         *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
 
 ## Personal progress <a name="personal_progress"></a>
 ### Datacamp accomplishments <a name="datacamp"></a>
@@ -158,7 +158,7 @@ I was the one that wrote this program, with Danny helping by talking me through 
 
 </details>
 
-##### Results plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
+##### Results of plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
 The result of plotting the rotations for Z1, X and Z2 individually per person is displayed below. We aren't certain what kind of conclusions we can make with this information, but will definitely dive into that.  
 
 <details>
@@ -184,7 +184,7 @@ In the search of new features to make a separation between the options in the OR
 
 </details>
 
-###### Results of plotting position, velocity and acceleration <a name= "res_p_v_a"></a>
+##### Results of plotting position, velocity and acceleration <a name= "res_p_v_a"></a>
 
 <details>
    <summary>Click here to view results of the code above</summary>
