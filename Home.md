@@ -56,19 +56,18 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 
 ## Communication <a name="communication"></a>
 ### Feedback <a name="feedback"></a>
-
+#### Received feedback from groupmembers <a name="received_fb"></a>
 <details>
    <summary>Click for received feedback from groupmembers</summary>
 
-#### Received feedback from groupmembers <a name="received_fb"></a>
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
 
 </details>
 
+#### Given feedback for groupmembers <a name="given_fb"></a>
+
 <details>
     <summary>Click for given feedback to groupmembers per member</summary>
-
-#### Given feedback for groupmembers <a name="given_fb"></a>
 ##### Feedback for myself
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
 ##### Feedback for Jasmijn
