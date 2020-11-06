@@ -31,10 +31,12 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
 ### Datacamp accomplishments <a name="datacamp"></a>
 <details>
    <summary>Click for proof of all the DataCamp courses</summary>
+
 All the mandatory courses, advised courses and some extra courses that interest me are completed.  
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof3.png)
+
 </details>
 
 ### Jupyter accomplishments <a name="jupyter"></a>
