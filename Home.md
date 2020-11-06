@@ -22,6 +22,10 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
          *  [Results of plotting the symmetry of the rotation in the shoulders](#res_sym_rot_shoulder)
       *  [Plotting Euler angles (Z1, X, Z2) left for two categories](#code_eul_z1xz2_left)
          *  [Results plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
+   *  [Search for features](#search_features)
+      *  [Position, velocity and acceleration](#p_v_a)
+         *  [Code for plotting position, velocity and acceleration](#code_p_v_a)
+            *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
 
 ## Personal progress <a name="personal_progress"></a>
 ### Datacamp accomplishments <a name="datacamp"></a>
@@ -118,3 +122,20 @@ The result of plotting the rotations for Z1, X and Z2 individually per person is
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_X.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z2.png)
+
+<a name="rotation_matrices"></a>
+### Search for features <a name="search_features"></a>
+#### Position, velocity and acceleration <a name="p_v_a"></a>
+##### Code for plotting position, velocity and acceleration <a name="code_p_v_a"></a>
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code2.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code3.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code4.png)
+
+###### Results of plotting position, velocity and acceleration <a name= "res_p_v_a"></a>
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat1_pat1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat2_pat19.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat3_pat12.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat4_pat1.png)
