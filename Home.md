@@ -28,15 +28,18 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
             *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
 
 ## Personal progress <a name="personal_progress"></a>
-> ### Datacamp accomplishments <a name="datacamp"></a>
+### Datacamp accomplishments <a name="datacamp"></a>
+<details>
+   <summary>Click for proof of all the DataCamp courses</summary>
 All the mandatory courses, advised courses and some extra courses that interest me are completed.  
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof3.png)
+</details>
 
-> ### Jupyter accomplishments <a name="jupyter"></a>
+### Jupyter accomplishments <a name="jupyter"></a>
 All the tutorial exercises are completed, and I took a screenshot per lessons as proof.
-> #### Week 1: screenshot of L1.3 Polynomial Regression
+#### Week 1: screenshot of L1.3 Polynomial Regression
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L1.3_PolynomialRegression.png)
 > #### Week 2: screenshot of L2.4 SGDRegressor Multivariate
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L2.4_SGDRegressorMultivariate.png)
