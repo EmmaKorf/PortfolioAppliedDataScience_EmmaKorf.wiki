@@ -118,6 +118,9 @@ Tim and Jasmijn were given the assignment to provide insight in were the anomali
 #### Plotting the symmetry of the rotation in the shoulders <a name="code_sym_rot_shoulder"><a/>
 Danny and I worked on writing code to plot the symmetry of rotation in the shoulder blades, per rotation (Z1, X, Z2). We specifically looked at the abduction movement, because there is a clear range of heights of the wrists where the shoulder blades should start to move.  I assisted Danny by researching information, watching along as he programmed, gave my insights and opinion and asked for explanation if I didn't understand a part of the code. Danny did the writing itself and most of the building of the code, because I have some trouble with that. It helped to look at his approach and the next time we program together, I will do the actual programming and building the code to apply what I learned.The written code is added in screenshots below.
 
+<details>
+   <summary>Click here to view screenshots of the code</summary>
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel3.png)
@@ -125,7 +128,13 @@ Danny and I worked on writing code to plot the symmetry of rotation in the shoul
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel5.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel6.png)
 
+</details>
+
 ##### Results of plotting the symmetry of the rotation in the shoulders <a name="res_sym_rot_shoulder"><a/>
+
+<details>
+   <summary>Click here to view the results of the code above</summary>
+
 ###### Result of plotting symmetry of rotation in the shouders for category 1 patient 1
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c1_p1.png)
 ###### Result of plotting symmetry of rotation in the shouders for category 2 patient 5
@@ -135,20 +144,32 @@ Danny and I worked on writing code to plot the symmetry of rotation in the shoul
 ###### Result of plotting symmetry of rotation in the shouders for category 4 patient 2
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c4_p2.png)
 
+</details>
+
 #### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
 In the understanding code Euler angles for two categories are calculated for the movement abduction, AB. These Euler angles are added to the initial data frame and plotted in subplots. The Euler angles are constructed by multiplying yaw1, pitch and finally yaw2. All these different rotation angles are plotted separately from each other, for all the patients in each category. The patients with a frame count greater than 200 were excluded from these graphs, because it distorts the information in the plots with significantly lower amounts of frames. 
 I was the one that wrote this program, with Danny helping by talking me through building the code and assisting by explaining his vision for components of the code and researching some functions.
+
+<details>
+   <summary>Click here to view screenshots of the code</summary>
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel3.png)
 
+</details>
+
 ##### Results plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
 The result of plotting the rotations for Z1, X and Z2 individually per person is displayed below. We aren't certain what kind of conclusions we can make with this information, but will definitely dive into that.  
+
+<details>
+   <summary>Click here to view the results of the code above</summary>
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_X.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z2.png)
+
+</details>
 
 <a name="rotation_matrices"></a>
 ### Search for features <a name="search_features"></a>
