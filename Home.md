@@ -195,20 +195,19 @@ In the search of new features to make a separation between the options in the OR
 
 The results of the code added above looked like this. We plotted the attributes of category 1, patient 1 where we can see a smooth movement in the y and z direction. The velocity increases and decreases gradually, indicating a smooth movement without any weird movements. The acceleration has very small spikes and comparing the height of these spikes seems to hint to an increase in height of spikes if the patient suffers from greater injuries.
 
-####### Results of plotting position, velocity and acceleration (category 1: patient 1)
+###### Results of plotting position, velocity and acceleration (category 1: patient 1)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat1_pat1.png)
 
-####### Results of plotting position, velocity and acceleration (category 2: patient 19)
+###### Results of plotting position, velocity and acceleration (category 2: patient 19)
 
-![]
-(https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat2_pat19.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat2_pat19.png)
 
-####### Results of plotting position, velocity and acceleration (category 3: patient 12)
+###### Results of plotting position, velocity and acceleration (category 3: patient 12)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat3_pat12.png)
 
-####### Results of plotting position, velocity and acceleration (category 4: patient 1)
+###### Results of plotting position, velocity and acceleration (category 4: patient 1)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat4_pat1.png)
 
