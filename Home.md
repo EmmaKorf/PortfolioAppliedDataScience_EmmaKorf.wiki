@@ -44,19 +44,21 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 
 <details>
    <summary>Click for proof of Jupyter assignments per week</summary>
+
 #### Week 1: screenshot of L1.3 Polynomial Regression
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L1.3_PolynomialRegression.png)
-> #### Week 2: screenshot of L2.4 SGDRegressor Multivariate
+#### Week 2: screenshot of L2.4 SGDRegressor Multivariate
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L2.4_SGDRegressorMultivariate.png)
-> #### Week 3:
-> #### Week 4:
-> #### Week 5:
+#### Week 3:
+#### Week 4:
+#### Week 5:
 
 </details>
 
 ## Communication <a name="communication"></a>
 ### Feedback <a name="feedback"></a>
 #### Received feedback from groupmembers <a name="received_fb"></a>
+
 <details>
    <summary>Click for received feedback from groupmembers</summary>
 
@@ -68,6 +70,7 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 
 <details>
     <summary>Click for given feedback to groupmembers per member</summary>
+
 ##### Feedback for myself
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
 ##### Feedback for Jasmijn
