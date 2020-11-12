@@ -112,7 +112,14 @@ If you would like to review the whole plan of attack, including the parts my gro
 ### Documentation anomalies in the dataset <a name="doc_anomalies"><a/>
 Tim and Jasmijn were given the assignment to provide insight in were the anomalies in the dataset are. They did this by building some code and typing the results somewhere in the comments of that code. To provide some more oversight, I took a look at the code and formulated the anomalies properly. I took a screenshot of the document I made and added in the Teams files.
 
+<details>
+   <summary>Click for the documentation of anomilies in the dataset</summary>
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/documentation%20anomilies%20in%20dataset.png)
+
+</details>
+
+
 
 ### Documentation of essence features of 'AB' <a name="essence_AB"><a/>
 
