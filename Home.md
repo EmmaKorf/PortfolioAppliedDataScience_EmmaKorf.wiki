@@ -26,6 +26,8 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Position, velocity and acceleration](#p_v_a)
          *  [Code for plotting position, velocity and acceleration](#code_p_v_a)
          *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
+         *  [Code of experiments implementing velocity and acceleration](#code_exp_vel_acc)
+         *  [Results of experiments, what are promising features?](#res_exp_vel_acc)
 
 ## Personal progress <a name="personal_progress"></a>
 ### Datacamp accomplishments <a name="datacamp"></a>
@@ -213,5 +215,28 @@ The results of the code added above looked like this. We plotted the attributes 
 
 </details>
 
+##### Code of experiments implementing velocity and acceleration <a name= "code_exp_vel_acc"></a>
 
 
+<details>
+   <summary>Click here to view screenshots of the code</summary>
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code1.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code2.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code3.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code4.png)
+
+
+</details>
+
+##### Results of experiments, what are promising features? <a name= "res_exp_vel_acc"></a>
+
+<details>
+   <summary>Click here to view screenshots of the code</summary>
+
+
+
+</details>
