@@ -216,7 +216,8 @@ The results of the code added above looked like this. We plotted the attributes 
 </details>
 
 ##### Code of experiments implementing velocity and acceleration <a name= "code_exp_vel_acc"></a>
-
+When certain feature look promising to distinguish between different categories, an experiment is made to test if this is actually the case. My task last week was to plot positions, velocities and accelerations in all three directions for the movement 'AB'. Therefor, I wanted to continue working with these features to figure out if the plotted factors are usable in the definite OR-ensemble. 
+I did this by writing code you can view below. Since there are a lot of features to be tested and even more possible combinations of promising features and other factors, I thought it would be overkill to show all the code for every instance. Instead I added as much code as possible, with part of the features in the comments. A lot of combinations gave rather bad outcomes like a precision under 1.0 (which is mandatory for all features we add to our ensemble) and extremely low recalls and accuracy. 
 
 <details>
    <summary>Click here to view screenshots of the code</summary>
@@ -229,14 +230,17 @@ The results of the code added above looked like this. We plotted the attributes 
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code4.png)
 
-
 </details>
 
 ##### Results of experiments, what are promising features? <a name= "res_exp_vel_acc"></a>
+The features and specific combinations that fulfilled our wishes and give promising outcomes for the accuracy and recall are added as screenshots below. A short description of the picture and explanation of what the feature is and what parameters were used, are added.
 
 <details>
    <summary>Click here to view screenshots of the code</summary>
 
+The feature used in this experiment is the acceleration of the elbows. First the velocity and then the acceleration is calculated. Followed by taking the absolute value, to be able to take the max over the highest and lowest peak of the plot. After that dropna was used to ensure that there wouldn't occur any problems due to NaN values. The factor which was used in fit_inliers_ensemble is 1.4. As shown in the picture the precision for the feature acc_elbows_z_r_max_AB is 1.0 and the recall and accuracy are acceptable. A nice 0.622 and 0.70 in addition to other promising features, can increase the recall and accuracy even more. (Original ensemble already has recall: 0.702703 and accuracy: 0.833333)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/acc_elbow_AB_1234_dropna_factor1.4.png)
 
 
 </details>
