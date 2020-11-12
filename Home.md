@@ -189,7 +189,8 @@ The result of plotting the rotations for Z1, X and Z2 individually per person is
 <details>
    <summary>Click here to view screenshots of the code</summary>
 
-In the search of new features to make a separation between the options in the OR ensemble, we wanted to plot the position, velocity and acceleration of the elbow of both sides of a patient. Danny and I made the beginning of the code and together with Donna I finished writing this code. 
+In the search of new features to make a separation between the options in the OR ensemble, we wanted to plot the position, velocity and acceleration of the elbow of both sides of a patient. Danny and I made the beginning of the code and together with Donna I finished writing this code.
+ 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code3.png)
