@@ -119,9 +119,9 @@ Tim and Jasmijn were given the assignment to provide insight in were the anomali
 
 </details>
 
-
-
 ### Documentation of essence features of 'AB' <a name="essence_AB"><a/>
+In order to keep track of the great amount of combinations that can be made when trying out potential features, I kept a sort log of the feature combinations along with the used parameters. The results of the experiments are added as screenshots and the promising features are marked yellow. To get a better explanation, view the 'Results of experiments, what are promising features?' chapter of this Wiki. There I added all combinations that seem promising to add to the existing ensemble and explain what parameters were used etc.
+This document was a quick and dirty approach to keep track and show what features I had already checked. [Click here to view the document](!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
 
 
 ## Written code and results <a name="written_code_and_results"><a/>
