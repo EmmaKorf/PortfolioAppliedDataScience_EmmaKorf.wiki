@@ -28,6 +28,8 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
          *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
          *  [Code of experiments implementing velocity and acceleration](#code_exp_vel_acc)
          *  [Results of experiments, what are promising features?](#res_exp_vel_acc)
+      *  [Angular velocity and acceleration](#angular_v_a)
+         *  [Code for calculating angular velocity and acceleration and implementing in an experiment](#code_res_angular_v_a) 
 
 ## Personal progress <a name="personal_progress"></a>
 ### Datacamp accomplishments <a name="datacamp"></a>
@@ -254,3 +256,28 @@ The feature used in this experiment is the acceleration of the elbows. First the
 
 
 </details>
+
+#### Angular velocity and acceleration <a name="angular_v_a"></a>
+##### Code for calculating angular velocity and acceleration and implementing in an experiment <a name="code_res_angular_v_a"></a>
+Jasmijn and I wrote a code to analyse the features 'Angular velocity' and 'Angular acceleration'. Jasmijn wrote the code and I gave my ideas, insights and findings. Along while Jasmijn was creating functions, I worked on creating the same functions to actively be working for the same solution. 
+For the movements 'AB', 'AF', and 'RF' the length of the upper arm was calculated first. After that the sum of velocities per arm were calculated using Pythagoras' theorem. By using the formula v=ω*r the angular velocity can be calculated. ω=v/r, where v is the sum of velocities per arm and r is the length of the arm. This calculation was done per frame for both the left and right elbow. 
+For the movement 'EL' is also an interesting feature, only the angular velocity of the wrists are interesting instead of the elbows. So a small addition to the already existing code was made, to calculate the length of the forearm for both left and right. The total velocity is divided by the length of the forearm, just like in the formula we used for the other movements. 
+To find the angular acceleration, the only addition that has to be done in to differentiate the angular velocity. This is easily done by using the .diff() function by using axis=0 as the argument, so it calculates the difference between the rows of a column.
+The results of these features shown in the tables created by running the features in an experiment. 
+
+<details>
+   <summary>Click here to view screenshots of the code</summary>
+ 
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code2.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code3.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code4.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code5.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code6.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code7.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code8.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code9.png)
+
+</details>
+
+
