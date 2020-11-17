@@ -261,8 +261,11 @@ The feature used in this experiment is the acceleration of the elbows. First the
 ##### Code for calculating angular velocity and acceleration and implementing in an experiment <a name="code_res_angular_v_a"></a>
 Jasmijn and I wrote a code to analyse the features 'Angular velocity' and 'Angular acceleration'. Jasmijn wrote the code and I gave my ideas, insights and findings. Along while Jasmijn was creating functions, I worked on creating the same functions to actively be working for the same solution. 
 For the movements 'AB', 'AF', and 'RF' the length of the upper arm was calculated first. After that the sum of velocities per arm were calculated using Pythagoras' theorem. By using the formula v=ω*r the angular velocity can be calculated. ω=v/r, where v is the sum of velocities per arm and r is the length of the arm. This calculation was done per frame for both the left and right elbow. 
+
 For the movement 'EL' is also an interesting feature, only the angular velocity of the wrists are interesting instead of the elbows. So a small addition to the already existing code was made, to calculate the length of the forearm for both left and right. The total velocity is divided by the length of the forearm, just like in the formula we used for the other movements. 
+
 To find the angular acceleration, the only addition that has to be done in to differentiate the angular velocity. This is easily done by using the .diff() function by using axis=0 as the argument, so it calculates the difference between the rows of a column.
+
 The results of these features shown in the tables created by running the features in an experiment. 
 
 <details>
