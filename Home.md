@@ -12,11 +12,11 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Public presentation week 4](#public_pres_4)
       *  [Presentation week 11](#pres_11)
       *  [Presentation week ??](#pres_??)
-*  [Paperwork](#paperwork)
+*  [Communication](#communication)
    *  [Plan of Attack](#poa)
    *  [Documentation anomalies in the dataset](#doc_anomalies)
    *  [Documentation of essence features of 'AB'](#essence_AB)
-*  [Written code and results](#written_code_and_results)
+*  [Predictive Analytics](#written_code_and_results)
    *  [Rotation matrices](#rotation_matrices)
       *  [Plotting the symmetry of the rotation in the shoulders](#code_sym_rot_shoulder)
          *  [Results of plotting the symmetry of the rotation in the shoulders](#res_sym_rot_shoulder)
@@ -31,8 +31,8 @@ Welcome to the PortfolioAppliedDataScience_EmmaKorf wiki!
       *  [Angular velocity and acceleration](#angular_v_a)
          *  [Code for calculating angular velocity and acceleration and implementing in an experiment](#code_res_angular_v_a) 
 
-## Personal progress <a name="personal_progress"></a>
-### Datacamp accomplishments <a name="datacamp"></a>
+# Personal progress <a name="personal_progress"></a>
+## Datacamp accomplishments <a name="datacamp"></a>
 <details>
    <summary>Click for proof of all the DataCamp courses</summary>
 
@@ -43,25 +43,22 @@ All the mandatory courses, advised courses and some extra courses that interest 
 
 </details>
 
-### Jupyter accomplishments <a name="jupyter"></a>
+## Jupyter accomplishments <a name="jupyter"></a>
 All the tutorial exercises are completed, and I took a screenshot per lessons as proof.
 
 <details>
    <summary>Click for proof of Jupyter assignments per week</summary>
 
-#### Week 1: screenshot of L1.3 Polynomial Regression
+### Week 1: screenshot of L1.3 Polynomial Regression
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L1.3_PolynomialRegression.png)
-#### Week 2: screenshot of L2.4 SGDRegressor Multivariate
+### Week 2: screenshot of L2.4 SGDRegressor Multivariate
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L2.4_SGDRegressorMultivariate.png)
-#### Week 3:
-#### Week 4:
-#### Week 5:
 
 </details>
 
-## Communication <a name="communication"></a>
-### Feedback <a name="feedback"></a>
-#### Received feedback from groupmembers <a name="received_fb"></a>
+# Research project <a name="research_project"></a>
+## Feedback <a name="feedback"></a>
+### Received feedback from groupmembers <a name="received_fb"></a>
 
 <details>
    <summary>Click for received feedback from groupmembers</summary>
@@ -70,52 +67,42 @@ All the tutorial exercises are completed, and I took a screenshot per lessons as
 
 </details>
 
-#### Given feedback for groupmembers <a name="given_fb"></a>
+### Given feedback for groupmembers <a name="given_fb"></a>
 
 <details>
     <summary>Click for given feedback to groupmembers per member</summary>
 
-##### Feedback for myself
+#### Feedback for myself
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
-##### Feedback for Jasmijn
+#### Feedback for Jasmijn
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_jasmijn.png)
-##### Feedback for Donna
+#### Feedback for Donna
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_donna.png)
-##### Feedback for Beau
+#### Feedback for Beau
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_beau.png)
-##### Feedback for Danny
+#### Feedback for Danny
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_danny.png)
-##### Feedback for Tim
+#### Feedback for Tim
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_tim.png)
 
 </details>
 
-### Presentations <a name="presentations"></a>
-#### Public presentation week 4 <a name="public_pres_4"><a/>
-In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
-
-#### Presentation week 11 <a name="pres_11"><a/>
-In the beginning of week eleven I gave the weekly presentation representing the group. Beginning with a short summary of what our project entails, continuing with the progress we made in the week after the last presentation. Then gave a short overview of the planning for this week, including the meeting with the project owner Jurriaan de Groot and continuing to analyse the features we have found in the last couple of weeks. The full presentation is linked here, to view in the GitHub code. There you can download it, if you would like to review the topics and/or slides I just mentioned.
-[Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2011%20presentation%20(16-11).pptx)
-
-#### Presentation week ?? <a name="pres_??"><a/>
-
-## Paperwork <a name="paperwork"><a/>
-### Plan of attack <a name="poa"><a/>
+# Communication <a name="communication"><a/>
+## Plan of attack <a name="poa"><a/>
 
 <details>
    <summary>Click to view the challenge and cause, and a link to the entire POA</summary>
 
-#### Challenge and cause
+### Challenge and cause
 When making the plan of attack, we divided the parts of the document over each group member. I volunteered to write the challenge and the cause for the project. I added an image of these parts down below. 
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/challenge%20and%20cause.png)
-#### Entire plan of attack
+### Entire plan of attack
 If you would like to review the whole plan of attack, including the parts my group members wrote, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx).
 
 </details>
 
-### Documentation anomalies in the dataset <a name="doc_anomalies"><a/>
+## Documentation anomalies in the dataset <a name="doc_anomalies"><a/>
 Tim and Jasmijn were given the assignment to provide insight in were the anomalies in the dataset are. They did this by building some code and typing the results somewhere in the comments of that code. To provide some more oversight, I took a look at the code and formulated the anomalies properly. I took a screenshot of the document I made and added in the Teams files.
 
 <details>
@@ -125,14 +112,24 @@ Tim and Jasmijn were given the assignment to provide insight in were the anomali
 
 </details>
 
-### Documentation of essence features of 'AB' <a name="essence_AB"><a/>
+## Documentation of essence features of 'AB' <a name="essence_AB"><a/>
 In order to keep track of the great amount of combinations that can be made when trying out potential features, I kept a sort log of the feature combinations along with the used parameters. The results of the experiments are added as screenshots and the promising features are marked yellow. To get a better explanation, view the 'Results of experiments, what are promising features?' chapter of this Wiki. There I added all combinations that seem promising to add to the existing ensemble and explain what parameters were used etc.
 This document was a quick and dirty approach to keep track and show what features I had already checked. [Click here to view the document](!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
 
+## Presentations <a name="presentations"></a>
+### Public presentation week 4 <a name="public_pres_4"><a/>
+In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
 
-## Written code and results <a name="written_code_and_results"><a/>
-### Rotation matrices <a name="rotation_matrices"></a>
-#### Plotting the symmetry of the rotation in the shoulders <a name="code_sym_rot_shoulder"><a/>
+### Presentation week 11 <a name="pres_11"><a/>
+In the beginning of week eleven I gave the weekly presentation representing the group. Beginning with a short summary of what our project entails, continuing with the progress we made in the week after the last presentation. Then gave a short overview of the planning for this week, including the meeting with the project owner Jurriaan de Groot and continuing to analyse the features we have found in the last couple of weeks. The full presentation is linked here, to view in the GitHub code. There you can download it, if you would like to review the topics and/or slides I just mentioned.
+[Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2011%20presentation%20(16-11).pptx)
+
+### Presentation week ?? <a name="pres_??"><a/>
+
+
+# Predictive Analytics <a name="written_code_and_results"><a/>
+## Rotation matrices <a name="rotation_matrices"></a>
+### Plotting the symmetry of the rotation in the shoulders <a name="code_sym_rot_shoulder"><a/>
 Danny and I worked on writing code to plot the symmetry of rotation in the shoulder blades, per rotation (Z1, X, Z2). We specifically looked at the abduction movement, because there is a clear range of heights of the wrists where the shoulder blades should start to move.  I assisted Danny by researching information, watching along as he programmed, gave my insights and opinion and asked for explanation if I didn't understand a part of the code. Danny did the writing itself and most of the building of the code, because I have some trouble with that. It helped to look at his approach and the next time we program together, I will do the actual programming and building the code to apply what I learned.The written code is added in screenshots below.
 
 <details>
@@ -147,23 +144,23 @@ Danny and I worked on writing code to plot the symmetry of rotation in the shoul
 
 </details>
 
-##### Results of plotting the symmetry of the rotation in the shoulders <a name="res_sym_rot_shoulder"><a/>
+#### Results of plotting the symmetry of the rotation in the shoulders <a name="res_sym_rot_shoulder"><a/>
 
 <details>
    <summary>Click here to view the results of the code above</summary>
 
-###### Result of plotting symmetry of rotation in the shouders for category 1 patient 1
+##### Result of plotting symmetry of rotation in the shouders for category 1 patient 1
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c1_p1.png)
-###### Result of plotting symmetry of rotation in the shouders for category 2 patient 5
+##### Result of plotting symmetry of rotation in the shouders for category 2 patient 5
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c2_p5.png)
-###### Result of plotting symmetry of rotation in the shouders for category 3 patient 5
+##### Result of plotting symmetry of rotation in the shouders for category 3 patient 5
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c3_p5.png)
-###### Result of plotting symmetry of rotation in the shouders for category 4 patient 2
+##### Result of plotting symmetry of rotation in the shouders for category 4 patient 2
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c4_p2.png)
 
 </details>
 
-#### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
+### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
 In the understanding code Euler angles for two categories are calculated for the movement abduction, AB. These Euler angles are added to the initial data frame and plotted in subplots. The Euler angles are constructed by multiplying yaw1, pitch and finally yaw2. All these different rotation angles are plotted separately from each other, for all the patients in each category. The patients with a frame count greater than 200 were excluded from these graphs, because it distorts the information in the plots with significantly lower amounts of frames. 
 I was the one that wrote this program, with Danny helping by talking me through building the code and assisting by explaining his vision for components of the code and researching some functions.
 
@@ -176,7 +173,7 @@ I was the one that wrote this program, with Danny helping by talking me through 
 
 </details>
 
-##### Results of plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
+#### Results of plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
 The result of plotting the rotations for Z1, X and Z2 individually per person is displayed below. We aren't certain what kind of conclusions we can make with this information, but will definitely dive into that.  
 
 <details>
@@ -188,9 +185,9 @@ The result of plotting the rotations for Z1, X and Z2 individually per person is
 
 </details>
 
-### Search for features <a name="search_features"></a>
-#### Position, velocity and acceleration <a name="p_v_a"></a>
-##### Code for plotting position, velocity and acceleration <a name="code_p_v_a"></a>
+## Search for features <a name="search_features"></a>
+### Position, velocity and acceleration <a name="p_v_a"></a>
+#### Code for plotting position, velocity and acceleration <a name="code_p_v_a"></a>
 In the search of new features to make a separation between the options in the OR ensemble, we wanted to plot the position, velocity and acceleration of the elbow of both sides of a patient. Danny and I made the beginning of the code and together with Donna I finished writing this code.
 
 <details>
@@ -203,31 +200,31 @@ In the search of new features to make a separation between the options in the OR
 
 </details>
 
-##### Results of plotting position, velocity and acceleration <a name= "res_p_v_a"></a>
+#### Results of plotting position, velocity and acceleration <a name= "res_p_v_a"></a>
 The results of the code added above looked like this. We plotted the attributes of category 1, patient 1 where we can see a smooth movement in the y and z direction. The velocity increases and decreases gradually, indicating a smooth movement without any weird movements. The acceleration has very small spikes and comparing the height of these spikes seems to hint to an increase in height of spikes if the patient suffers from greater injuries.
 
 <details>
    <summary>Click here to view results of the code above</summary>
 
-###### Results of plotting position, velocity and acceleration (category 1: patient 1)
+##### Results of plotting position, velocity and acceleration (category 1: patient 1)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat1_pat1.png)
 
-###### Results of plotting position, velocity and acceleration (category 2: patient 19)
+##### Results of plotting position, velocity and acceleration (category 2: patient 19)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat2_pat19.png)
 
-###### Results of plotting position, velocity and acceleration (category 3: patient 12)
+##### Results of plotting position, velocity and acceleration (category 3: patient 12)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat3_pat12.png)
 
-###### Results of plotting position, velocity and acceleration (category 4: patient 1)
+##### Results of plotting position, velocity and acceleration (category 4: patient 1)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat4_pat1.png)
 
 </details>
 
-##### Code of experiments implementing velocity and acceleration <a name= "code_exp_vel_acc"></a>
+#### Code of experiments implementing velocity and acceleration <a name= "code_exp_vel_acc"></a>
 When certain feature look promising to distinguish between different categories, an experiment is made to test if this is actually the case. My task last week was to plot positions, velocities and accelerations in all three directions for the movement 'AB'. Therefor, I wanted to continue working with these features to figure out if the plotted factors are usable in the definite OR-ensemble. 
 I did this by writing code you can view below. Since there are a lot of features to be tested and even more possible combinations of promising features and other factors, I thought it would be overkill to show all the code for every instance. Instead I added as much code as possible, with part of the features in the comments. A lot of combinations gave rather bad outcomes like a precision under 1.0 (which is mandatory for all features we add to our ensemble) and extremely low recalls and accuracy. 
 
@@ -244,7 +241,7 @@ I did this by writing code you can view below. Since there are a lot of features
 
 </details>
 
-##### Results of experiments, what are promising features? <a name= "res_exp_vel_acc"></a>
+#### Results of experiments, what are promising features? <a name= "res_exp_vel_acc"></a>
 The features and specific combinations that fulfilled our wishes and give promising outcomes for the accuracy and recall are added as screenshots below. A short description of the picture and explanation of what the feature is and what parameters were used, are added.
 
 <details>
@@ -257,8 +254,8 @@ The feature used in this experiment is the acceleration of the elbows. First the
 
 </details>
 
-#### Angular velocity and acceleration <a name="angular_v_a"></a>
-##### Code for calculating angular velocity and acceleration and implementing in an experiment <a name="code_res_angular_v_a"></a>
+### Angular velocity and acceleration <a name="angular_v_a"></a>
+#### Code for calculating angular velocity and acceleration and implementing in an experiment <a name="code_res_angular_v_a"></a>
 Jasmijn and I wrote a code to analyse the features 'Angular velocity' and 'Angular acceleration'. Jasmijn wrote the code and I gave my ideas, insights and findings. Along while Jasmijn was creating functions, I worked on creating the same functions to actively be working for the same solution. 
 For the movements 'AB', 'AF', and 'RF' the length of the upper arm was calculated first. After that the sum of velocities per arm were calculated using Pythagoras' theorem. By using the formula v=ω*r the angular velocity can be calculated. ω=v/r, where v is the sum of velocities per arm and r is the length of the arm. This calculation was done per frame for both the left and right elbow. 
 
