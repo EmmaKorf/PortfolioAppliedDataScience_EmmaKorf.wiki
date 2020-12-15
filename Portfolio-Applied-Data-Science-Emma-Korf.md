@@ -10,6 +10,9 @@ Project group: OrthoEyes
 # Table of contents
 *  [Obligatory criteria](#obligatory_criteria)
    *  [Datacamp accomplishments](#datacamp)
+   *  [Reflection on my own contribution to the project](#reflection_own)
+   *  [Reflection on my own learning objectives](#reflection_learning)
+   *  [Evaluation on the group project as a whole](#reflection_group_project)
 *  [Communication](#communication)
    *  [Feedback](#feedback)
       *  [Received feedback from groupmembers](#received_fb)
@@ -70,6 +73,15 @@ All the mandatory courses, advised courses and some extra courses that interest 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof3.png)
 
 </details>
+
+## Reflection on my own contribution to the project <a name="reflection_own"></a>
+///
+
+## Reflection on my own learning objectives <a name="reflection_learning  "></a>
+///
+
+## Evaluation on the group project as a whole <a name="reflection_group_project "></a>
+///
 
 # Research project <a name="research_project"></a>
 ## Feedback <a name="feedback"></a>
