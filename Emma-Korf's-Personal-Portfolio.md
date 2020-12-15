@@ -220,14 +220,15 @@ While writing the paper I mainly focused on the Medical Justification and Calcul
 \
 Also I read the entire paper multiple times, adding comments, stating opportunities to improve the paper, along the way. I was quite thorough with reviewing the paragraphs, because a part of the project group would like to try to publish the paper in a journal if possible. The best version of what we can make, should represent us. That is why I am more critical than usual when reviewing not only others work, but also my own work.
 
-## Received feedback from group members <a name="received_fb"></a>
+## Feedback <a name="feedback"></a>
+### Received feedback from group members <a name="received_fb"></a>
 
 <details>
    <summary>Click for received feedback from groupmembers</summary>
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
 </details>
 
-## Given feedback for group members <a name="given_fb"></a>
+### Given feedback for group members <a name="given_fb"></a>
 
 <details>
     <summary>Click for given feedback to group members per member</summary>
