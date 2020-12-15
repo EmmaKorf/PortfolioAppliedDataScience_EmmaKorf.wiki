@@ -182,7 +182,7 @@ For some more specific subjects, I did research on topics including rotation mat
 * [ISB recommendation on definitions of joint coordinate systems ofvarious joints for the reporting of human joint motion—Part II:shoulder, elbow, wrist and hand](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/Wu_etal_2005%20(1).pdf) by Ge Wua, Frans C.T. van der Helmb, H.E.J.(DirkJan)Veeger, Mohsen Makhsouse, Peter Van Royf, Carolyn Angling, Jochem Nagelsh, Andrew R. Kardunai, Kevin McQuadej, Xuguang Wangk, Frederick W. Wernerl, and Bryan Buchholz
 
 ## Terminology <a name="terminology"></a>
-///
+<img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/shoulder_joint.png" width="640" height="450" />
 
 # Data preprocessing <a name="data_preprocessing"></a>
 ## Data exploration <a name="data_exploration"></a>
@@ -224,6 +224,7 @@ Also I read the entire paper multiple times, adding comments, stating opportunit
 
 <details>
    <summary>Click for received feedback from groupmembers</summary>
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
 </details>
 
@@ -231,6 +232,7 @@ Also I read the entire paper multiple times, adding comments, stating opportunit
 
 <details>
     <summary>Click for given feedback to group members per member</summary>
+
 ### Feedback for myself
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
 ### Feedback for Jasmijn
