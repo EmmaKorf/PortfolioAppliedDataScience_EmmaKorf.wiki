@@ -96,18 +96,18 @@ All the mandatory courses, advised courses and some extra courses that interest 
 ## Task definition <a name="task_definition"></a>
 Over the past three years, different project groups have worked on the project OrthoEyes. The final goal of the project is to classify individuals with different gradients of shoulder injuries, using a machine learning model and a camera. For this iteration of the project we are focusing on expanding and perfecting the OR-ensemble by searching for and implementing trustworthy and effective features. This is done by brainstorming features, evaluating the results of these features and their mathematical operations used, and medically justifying the useful features. We also want to make the model more trustworthy by cleaning and scaling the data which is used to train, validate and test the ensemble.\\
 
-**Main research question**
-Which models can be added to the OR-ensemble to improve the ability to identify individuals as part of the correct patient group, using the existing data gained from a Flock of Birds system?
-_Sub-questions_
+**Main research question** \ 
+Which models can be added to the OR-ensemble to improve the ability to identify individuals as part of the correct patient group, using the existing data gained from a Flock of Birds system? \
+_Sub-questions_ \
 * Based on the 3D animations from the Flock of Birds system, which features are promising for classifying shoulder injuries from a physiotherapeutic perspective?   \
-* Based on the data from the Flock of Birds system, which features are promising for classifying shoulder injuries from a data science perspective? \ 
-* Which ensemble methods result in the highest recall given a precision of 1.0 and is medically justifiable?  \
-* What is the certain added value of the parameters that were chosen in addition to the existing ensemble?  \
+* Based on the data from the Flock of Birds system, which features are promising for classifying shoulder injuries from a data science perspective? 
+* Which ensemble methods result in the highest recall given a precision of 1.0 and is medically justifiable?  
+* What is the certain added value of the parameters that were chosen in addition to the existing ensemble? 
 * How do patients refrain certain parts of movements and how can this be recognized in the dataset? 
 \
 The group and I wrote a 'Plan of Attack' which explains the goal, challenge, cause, target, result, planning, scope, consequences, conditions, and risks of this project in greater detail. The parts I wrote in this document are: challenge and cause. I read and gave feedback on every paragraph and helped thinking and formulating the research questions. To take a look at this entire document, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.pdf). \
 \
-p.s. The research questions in the document differ from the research questions stated above, because after a couple of weeks we made small alterations in the focus of our study. The research questions in the attached document are not up to date, whilst the questions above in the text are the most recent version.
+P.s. The research questions in the document differ from the research questions stated above, because after a couple of weeks we made small alterations in the focus of our study. The research questions in the attached document are not up to date, whilst the questions above in the text are the most recent version.
 
 ## Evaluation <a name="evaluation"></a>
 ///
