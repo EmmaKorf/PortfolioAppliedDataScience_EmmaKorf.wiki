@@ -5,9 +5,10 @@ Student number: 18070558 \
 Course: Applied Data Science \
 Project group: OrthoEyes 
 
+### A short summary of our project
+
 # Table of contents
-*  [Short summary of the project](#short_summ)
-*  [Personal progress](#personal_progress)
+*  [Obligatory criteria](#obligatory_criteria)
    *  [Datacamp accomplishments](#datacamp)
 *  [Communication](#communication)
    *  [Feedback](#feedback)
@@ -36,7 +37,7 @@ Project group: OrthoEyes
       *  [Angular velocity and acceleration](#angular_v_a)
          *  [Code for calculating angular velocity and acceleration and implementing in an experiment](#code_res_angular_v_a) 
 
-# Personal progress <a name="personal_progress"></a>
+# Obligatory criteria <a name="obligatory_criteria"></a>
 ## Datacamp accomplishments <a name="datacamp"></a>
 <details>
    <summary>Click for proof of all the DataCamp courses</summary>
