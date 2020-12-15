@@ -6,7 +6,7 @@ Course: Applied Data Science \
 Project group: OrthoEyes 
 
 ### A short summary of our project
-///
+During the previous iterations of the project, OrthoEyes, project groups tried to classify individuals with different degrees of shoulder ruptures. This is done using a machine learning algorithm, by analyzing data received from the LUMC. The data was obtained using the Flock of Birds system. As for this version of the project, the group focused on improving the OR-ensemble by adding features that give an indication if people have problems using their shoulder(s). The OR-ensemble was thought of by lecturers Mr. Vuurens, Mr. Andrioli and Mr. De Vlugt. The concept was an interesting idea with great potential, which is why the group decided to make an effort to improve the OR-ensemble.
 
 # Table of contents
 *  [Obligatory criteria](#obligatory_criteria)
