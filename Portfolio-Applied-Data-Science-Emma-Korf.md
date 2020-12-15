@@ -40,7 +40,28 @@ Project group: OrthoEyes
 # Obligatory criteria <a name="obligatory_criteria"></a>
 ## Datacamp accomplishments <a name="datacamp"></a>
 
+* Introduction to Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate2.pdf)
+* Intermediate Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate3.pdf)
+* Python Data Science Toolbox (Part 1) : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate4.pdf)
+* Python Data Science Toolbox (Part 2) : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate5.pdf)
+* pandas Foundations : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate6.pdf)
+* Introduction to Data Visualization in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate7.pdf)
+* Manipulating DataFrames with pandas : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate19.pdf)
+* Data Types for Data Science in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate20.pdf)
+* Cleaning Data in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate8.pdf)
+* Preprocessing for Machine Learning in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate9.pdf)
+* Merging DataFrames with pandas : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate10.pdf)
+* Exploratory Data Analysis in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate11.pdf)
+* Hyperparameter Tuning in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate12.pdf)
+* Writing Efficient Python Code : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate13.pdf)
+* Winning a Kaggle Competition in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate14.pdf)
+* Intermediate Data Visualization with Seaborn : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate15.pdf)
+* Introduction to Deep Learning with PyTorch : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate16.pdf)
+* Introduction to Data Science in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate17.pdf)
+* Working with Dates and Times in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate18.pdf)
 * Data Manipulation with pandas : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate_1.pdf)
+
+
 <details>
    <summary>Click for proof of all the DataCamp courses</summary>
 
