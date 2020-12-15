@@ -40,10 +40,11 @@ Project group: OrthoEyes
 
 *  [Communication](#communication)
    *  [Presentations](#presentations)
+   *  [Writing the paper](#paper)
    *  [Feedback](#feedback)
       *  [Received feedback from group members](#received_fb)
       *  [Given feedback for group members](#given_fb)
-
+  
 # Obligatory criteria <a name="obligatory_criteria"></a>
 ## Datacamp accomplishments <a name="datacamp"></a>
 
@@ -310,9 +311,6 @@ The results of these features shown in the tables created by running the feature
 
 </details>
 
-
-
-
 # Communication
 ## Presentations <a name="presentations"></a>
 
@@ -326,6 +324,10 @@ In the beginning of week eleven I gave the weekly presentation representing the 
 **Presentation week 14** \
 On Monday in the fourteenth week of the minor, I once again gave a presentation to inform the rest of the minor of the progress we made on our project. After a short overview of everything I was going to talk about, I gave a summary of what our project was about. Then I discussed the progress we had made since the week prior. After that I showed the definitive results of the OR-ensemble, seeing that I just informed everyone that the definitive feature selection was completed. To end the presentation I listed parts of the paper that still had to be written and explained a problem we have been facing when trying to test the model. Ending with if there were any questions, my third presentation was complete. If you want to take a look a the presentation slides I just briefly explained, the presentation is linked [here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2014%20presentation%20(14-12).pptx).
 
+
+## Writing the paper <a name="paper"></a>
+While writing the paper I mainly focused on the Medical Justification and Calculations of the Feature Selection and the Future Research chapters. Jasmijn wrote the first version of the Medical Justification, and I completed it by altering the text where needed, organizing the content and improving the used language and structure of the sentences. I wrote the Calculations of the features myself and revised those myself. Other member of the group added comments if they had suggestions or commentary, which I implemented if needed. Same goes for the Future Research, which I wrote myself and altered where needed.
+Also I read the entire paper multiple times, adding comments, stating opportunities to improve the paper, along the way. I was quite thorough with reviewing the paragraphs, because a part of the project group would like to try to publish the paper in a journal if possible. The best version of what we can make, should represent us. That is why I am more critical than usual when reviewing not only others work, but also my own work.
 
 ## Received feedback from group members <a name="received_fb"></a>
 
