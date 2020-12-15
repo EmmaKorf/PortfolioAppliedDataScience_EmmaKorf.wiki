@@ -120,7 +120,11 @@ Maybe a cool thing to note is that I will be applying what I learned during this
 As for my job, I am still not really sure where I see myself working in the future. It is hard for me to make such decisions, so I would rather keep studying and after completing my Bachelor continue with a master at the TU Delft. Maybe I will get more of an idea into where I would like to work during my internships. But for now, I am not sure what I want to do as a job and therefore am unsure if I will do something with Data Science at my job. The possibility is there, because I really enjoyed the project, working with data and models like we did, and coming to a great result at the end of the period. 
 
 ### Reflection of my own research
-In the beginning of the minor the group and I were trying to establish the direction we wanted to go with our research and familiarizing ourselves with the subject at hand. As part of getting in touch with the project OrthoEyes and clearing up what was already done by previous iterations of the project, I read 
+In the beginning of the minor the group and I were trying to establish the direction we wanted to go with our research and familiarizing ourselves with the subject at hand. As part of getting in touch with the project OrthoEyes and clearing up what was already done by previous iterations of the project, I read the paper of three previous groups that worked on this project. 
+List of literature I read:
+* [One-Sided Clissification for Interpretable Predictions](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/ortho.pdf) by Jeroen Vuurens, Tony Andrioli and Erwin de Vlugt
+* [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/Ortho_Eyes_Paper.pdf) by Arjun Sardjoe Missier, Lennart van Koppen, Brice Lang-Nguyen, Raphael Pickl, Hassan Ali, Eddie Versluis, Rachelle Kiepe, and Dr. Tony Andrioli
+* [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/paper_ortho_eyes2018-2019.pdf) by Kasper van der Hoofd, Luke de Keijzer, Vincent van den Oord, Rogier Zitman, and Dr. Tony Andrioli 
 
 ## Conclusions <a name="conclusions"></a>
 ///
