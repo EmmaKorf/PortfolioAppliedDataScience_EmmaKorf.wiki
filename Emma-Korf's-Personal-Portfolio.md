@@ -140,9 +140,19 @@ For some more specific subjects, I did research on topics including rotation mat
 ## Planning <a name="planning"></a>
 To plan the project, we used a Trello-board and a basic long term planing.
 
+<details>
+   <summary>Click here to view both plannings and explanations</summary>
+The image below is a screenshot of the second version of the main planning Jamsijn made. It is a global overview of the project and what general tasks need to be completed by which dates. This general planning helped stay on track and guide us through the project, but I have found the trello page a lot more useful than the global planning. We used the trello page every day and updated it weekly, but left the longterm planning behind a little during the progress of the project. It did help us keep track of where we were in the progress and if we were not falling behind on our tasks.
+<img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/longterm_planning.png" width="640" height="350"/>
+
 I added an image of the Trello board below and will give a short explanation of how we used it. DataCamp courses and Jupyter assignments were organized chronologically and every member of the project group could tick off their name if they finished that assignment. Due dates were implemented to keep up with the schedule. There is a to do list, which covers all tasks that need to be done and due dates as soon as these are decided. Every monday morning after the daily standup and weekly presentations, we had a planning meeting to list new tasks and discuss the deadlines for each of these tasks. As soon as we divided the tasks among the members of the team, the tasks were added in Trello (adding a cover to clearly distinguish the aspect of the project the task relates to) and back to work we went. As soon as a task was started and work on, this task is moved to 'In progress', 'Bezig' in Dutch. When the task is done, the card is moved to 'Done', or 'Klaar' in Dutch and the deadline in ticked of. \
 Seeing that the Trello page was easy accessible for all member of the group and all lecturers, it seemed like a good idea to list the literature we used in Trello too, including the name of whom found the paper. Furthermore, the retrospectives are planned in Trello and the results of these meetings, along with a group picture, is added every week. The presentations are also planned, under the name 'Presentaties'. If there were any tasks put on hold for a while or random ideas that could be useful in the future, these are added under 'Overig'. Everyone was in charge of updating their own cards and most of the times, this went great. Sometimes people needed a nudge to keep up with the board, but overall it was a great way to keep a grasp of the progress.\
 <img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/trelloboard.png" width="640" height="350"/>
+
+
+</details>
+
+
 
 
 ### Received feedback from group members <a name="received_fb"></a>
