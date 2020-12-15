@@ -6,9 +6,9 @@ Course: Applied Data Science \
 Project group: OrthoEyes 
 
 # Table of contents
+*  [Short summary of the project](#short_summ)
 *  [Personal progress](#personal_progress)
    *  [Datacamp accomplishments](#datacamp)
-   *  [Jupyter accomplishments](#jupyter)
 *  [Communication](#communication)
    *  [Feedback](#feedback)
       *  [Received feedback from groupmembers](#received_fb)
@@ -45,19 +45,6 @@ All the mandatory courses, advised courses and some extra courses that interest 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof1.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof2.png)
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof3.png)
-
-</details>
-
-## Jupyter accomplishments <a name="jupyter"></a>
-All the tutorial exercises are completed, and I took a screenshot per lessons as proof.
-
-<details>
-   <summary>Click for proof of Jupyter assignments per week</summary>
-
-### Week 1: screenshot of L1.3 Polynomial Regression
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L1.3_PolynomialRegression.png)
-### Week 2: screenshot of L2.4 SGDRegressor Multivariate
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Jupyter%20accomplishments/L2.4_SGDRegressorMultivariate.png)
 
 </details>
 
