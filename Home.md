@@ -39,6 +39,8 @@ Project group: OrthoEyes
 
 # Obligatory criteria <a name="obligatory_criteria"></a>
 ## Datacamp accomplishments <a name="datacamp"></a>
+
+* Data Manipulation with pandas : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate_1.pdf)
 <details>
    <summary>Click for proof of all the DataCamp courses</summary>
 
