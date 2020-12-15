@@ -21,22 +21,24 @@ Project group: OrthoEyes
    *  [Conclusions](#conclusions)
    *  [Planning](#planning)
 
+*  [Predictive Analysis](#predictive_analysis)
+   *  [Selecting a model](#selecting_a_model)
+   *  [Configuring a model](#configuring_a_model)
+   *  [Training a model](#training_a_model)
+   *  [Evaluating a model](#evaluating_a_model)
+   *  [Visualizing the outcome of the model](#visualizing_the_outcome)
 
+*  [Domain knowledge](#domain_knowledge)
+   *  [Introduction to the subject field](#intro_to_sub_field)
+   *  [Literature research](#literature_research)
+   *  [Terminology](#terminology)
 
-*  [Predictive Analytics](#written_code_and_results)
-   *  [Rotation matrices](#rotation_matrices)
-      *  [Plotting the symmetry of the rotation in the shoulders](#code_sym_rot_shoulder)
-         *  [Results of plotting the symmetry of the rotation in the shoulders](#res_sym_rot_shoulder)
-      *  [Plotting Euler angles (Z1, X, Z2) left for two categories](#code_eul_z1xz2_left)
-         *  [Results of plotting Euler angles left (category 1 and 3)](#res_eul_left_1_3)
-   *  [Search for features](#search_features)
-      *  [Position, velocity and acceleration](#p_v_a)
-         *  [Code for plotting position, velocity and acceleration](#code_p_v_a)
-         *  [Results of plotting position, velocity and acceleration](#res_p_v_a)
-         *  [Code of experiments implementing velocity and acceleration](#code_exp_vel_acc)
-         *  [Results of experiments, what are promising features?](#res_exp_vel_acc)
-      *  [Angular velocity and acceleration](#angular_v_a)
-         *  [Code for calculating angular velocity and acceleration and implementing in an experiment](#code_res_angular_v_a) 
+*  [Data preprocessing](#data_preprocessing)
+   *  [Data exploration](#data_exploration)
+   *  [Data cleansing](#data_cleansing)
+   *  [Data preparation](#data_preparation)
+   *  [Data explanation](#data_explanation)
+   *  [Data visualization](#data_visualization)
 
 *  [Communication](#communication)
    *  [Presentations](#presentations)
@@ -156,162 +158,50 @@ Seeing that the Trello page was easy accessible for all member of the group and 
 
 </details>
 
+# Predictive Analysis <a name="predictive_analysis"></a>
+## Selecting a model <a name="selecting_a_model"></a>
+///
+
+## Configuring a model <a name="configuring_a_model"></a>
+///
+
+## Training a model <a name="training_a_model"></a>
+///
+
+## Evaluating a model <a name="evaluating_a_model"></a>
+///
+
+## Visualizing the outcome of the model <a name="visualizing_the_outcome"></a>
+///
 
 
-# Predictive Analytics <a name="written_code_and_results"><a/>
-## Rotation matrices <a name="rotation_matrices"></a>
-### Plotting the symmetry of the rotation in the shoulders <a name="code_sym_rot_shoulder"><a/>
-Danny and I worked on writing code to plot the symmetry of rotation in the shoulder blades, per rotation (Z1, X, Z2). We specifically looked at the abduction movement, because there is a clear range of heights of the wrists where the shoulder blades should start to move.  I assisted Danny by researching information, watching along as he programmed, gave my insights and opinion and asked for explanation if I didn't understand a part of the code. Danny did the writing itself and most of the building of the code, because I have some trouble with that. It helped to look at his approach and the next time we program together, I will do the actual programming and building the code to apply what I learned.The written code is added in screenshots below.
+# Domain knowledge <a name="domain_knowledge"></a>
+## Introduction to the subject field <a name="intro_to_sub_field"></a>
+///
 
-<details>
-   <summary>Click here to view screenshots of the code</summary>
+## Literature research <a name="literature_research"></a>
+///
 
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel1.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel2.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel3.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel4.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel5.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20sym%20shoulder%20deel6.png)
+## Terminology <a name="terminology"></a>
+///
 
-</details>
+# Data preprocessing <a name="data_preprocessing"></a>
+## Data exploration <a name="data_exploration"></a>
+///
 
-#### Results of plotting the symmetry of the rotation in the shoulders <a name="res_sym_rot_shoulder"><a/>
+## Data cleansing <a name="data_cleansing"></a>
+///
 
-<details>
-   <summary>Click here to view the results of the code above</summary>
+## Data preparation <a name="data_preparation"></a>
+///
 
-##### Result of plotting symmetry of rotation in the shouders for category 1 patient 1
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c1_p1.png)
-##### Result of plotting symmetry of rotation in the shouders for category 2 patient 5
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c2_p5.png)
-##### Result of plotting symmetry of rotation in the shouders for category 3 patient 5
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c3_p5.png)
-##### Result of plotting symmetry of rotation in the shouders for category 4 patient 2
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/sym_rot_c4_p2.png)
+## Data explanation <a name="data_explanation"></a>
+///
 
-</details>
+## Data visualization <a name="data_visualization"></a>
+///
 
-### Plotting Euler angles (Z1, X, Z2) left for two categories <a name="code_eul_z1xz2_left"><a/>
-In the understanding code Euler angles for two categories are calculated for the movement abduction, AB. These Euler angles are added to the initial data frame and plotted in subplots. The Euler angles are constructed by multiplying yaw1, pitch and finally yaw2. All these different rotation angles are plotted separately from each other, for all the patients in each category. The patients with a frame count greater than 200 were excluded from these graphs, because it distorts the information in the plots with significantly lower amounts of frames. 
-I was the one that wrote this program, with Danny helping by talking me through building the code and assisting by explaining his vision for components of the code and researching some functions.
-
-<details>
-   <summary>Click here to view screenshots of the code</summary>
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel1.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel2.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/plot%20euler%20deel3.png)
-
-</details>
-
-#### Results of plotting Euler angles left (category 1 and 3) <a name="res_eul_1_3"><a/>
-The result of plotting the rotations for Z1, X and Z2 individually per person is displayed below. We aren't certain what kind of conclusions we can make with this information, but will definitely dive into that.  
-
-<details>
-   <summary>Click here to view the results of the code above</summary>
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z1.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_X.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Rotation%20Matrices/euler_angles_Z2.png)
-
-</details>
-
-## Search for features <a name="search_features"></a>
-### Position, velocity and acceleration <a name="p_v_a"></a>
-#### Code for plotting position, velocity and acceleration <a name="code_p_v_a"></a>
-In the search of new features to make a separation between the options in the OR ensemble, we wanted to plot the position, velocity and acceleration of the elbow of both sides of a patient. Danny and I made the beginning of the code and together with Donna I finished writing this code.
-
-<details>
-   <summary>Click here to view screenshots of the code</summary>
- 
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code1.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code2.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code3.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/acc_vel_code4.png)
-
-</details>
-
-#### Results of plotting position, velocity and acceleration <a name= "res_p_v_a"></a>
-The results of the code added above looked like this. We plotted the attributes of category 1, patient 1 where we can see a smooth movement in the y and z direction. The velocity increases and decreases gradually, indicating a smooth movement without any weird movements. The acceleration has very small spikes and comparing the height of these spikes seems to hint to an increase in height of spikes if the patient suffers from greater injuries.
-
-<details>
-   <summary>Click here to view results of the code above</summary>
-
-##### Results of plotting position, velocity and acceleration (category 1: patient 1)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat1_pat1.png)
-
-##### Results of plotting position, velocity and acceleration (category 2: patient 19)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat2_pat19.png)
-
-##### Results of plotting position, velocity and acceleration (category 3: patient 12)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat3_pat12.png)
-
-##### Results of plotting position, velocity and acceleration (category 4: patient 1)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/results/acc_vel_plot_cat4_pat1.png)
-
-</details>
-
-#### Code of experiments implementing velocity and acceleration <a name= "code_exp_vel_acc"></a>
-When certain feature look promising to distinguish between different categories, an experiment is made to test if this is actually the case. My task last week was to plot positions, velocities and accelerations in all three directions for the movement 'AB'. Therefor, I wanted to continue working with these features to figure out if the plotted factors are usable in the definite OR-ensemble. 
-I did this by writing code you can view below. Since there are a lot of features to be tested and even more possible combinations of promising features and other factors, I thought it would be overkill to show all the code for every instance. Instead I added as much code as possible, with part of the features in the comments. A lot of combinations gave rather bad outcomes like a precision under 1.0 (which is mandatory for all features we add to our ensemble) and extremely low recalls and accuracy. 
-
-<details>
-   <summary>Click here to view screenshots of the code</summary>
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code1.png)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code2.png)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code3.png)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/exp_acc_vel_code4.png)
-
-</details>
-
-#### Results of experiments, what are promising features? <a name= "res_exp_vel_acc"></a>
-The features and specific combinations that fulfilled our wishes and give promising outcomes for the accuracy and recall are added as screenshots below. A short description of the picture and explanation of what the feature is and what parameters were used, are added.
-
-<details>
-   <summary>Click here to view screenshots of the code</summary>
-
-The feature used in this experiment is the acceleration of the elbows. First the velocity and then the acceleration is calculated. Followed by taking the absolute value, to be able to take the max over the highest and lowest peak of the plot. After that dropna was used to ensure that there wouldn't occur any problems due to NaN values. The factor which was used in fit_inliers_ensemble is 1.4. As shown in the picture the precision for the feature acc_elbows_z_r_max_AB is 1.0 and the recall and accuracy are acceptable. A nice 0.622 and 0.70 in addition to other promising features, can increase the recall and accuracy even more. (Original ensemble already has recall: 0.702703 and accuracy: 0.833333)
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Acceleration%20and%20velocities/Experiment%20results/acc_elbow_AB_1234_dropna_factor1.4.png)
-
-
-</details>
-
-### Angular velocity and acceleration <a name="angular_v_a"></a>
-#### Code for calculating angular velocity and acceleration and implementing in an experiment <a name="code_res_angular_v_a"></a>
-Jasmijn and I wrote a code to analyse the features 'Angular velocity' and 'Angular acceleration'. Jasmijn wrote the code and I gave my ideas, insights and findings. Along while Jasmijn was creating functions, I worked on creating the same functions to actively be working for the same solution. 
-For the movements 'AB', 'AF', and 'RF' the length of the upper arm was calculated first. After that the sum of velocities per arm were calculated using Pythagoras' theorem. By using the formula v=ω*r the angular velocity can be calculated. ω=v/r, where v is the sum of velocities per arm and r is the length of the arm. This calculation was done per frame for both the left and right elbow. 
-
-For the movement 'EL' is also an interesting feature, only the angular velocity of the wrists are interesting instead of the elbows. So a small addition to the already existing code was made, to calculate the length of the forearm for both left and right. The total velocity is divided by the length of the forearm, just like in the formula we used for the other movements. 
-
-To find the angular acceleration, the only addition that has to be done in to differentiate the angular velocity. This is easily done by using the .diff() function by using axis=0 as the argument, so it calculates the difference between the rows of a column.
-
-The results of these features shown in the tables created by running the features in an experiment. 
-
-<details>
-   <summary>Click here to view screenshots of the code</summary>
- 
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code1.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code2.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code3.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code4.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code5.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code6.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code7.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code8.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/Angular%20velocity%20and%20acceleration/ang_vel_code9.png)
-
-</details>
-
-# Communication
+# Communication <a name="communication"></a>
 ## Presentations <a name="presentations"></a>
 
 **Public presentation week 4** \
@@ -337,7 +227,7 @@ Also I read the entire paper multiple times, adding comments, stating opportunit
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
 </details>
 
-## Given feedback for groupmembers <a name="given_fb"></a>
+## Given feedback for group members <a name="given_fb"></a>
 
 <details>
     <summary>Click for given feedback to group members per member</summary>
