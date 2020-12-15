@@ -314,17 +314,6 @@ The results of these features shown in the tables created by running the feature
 
 
 # Communication
-
-*  [Communication](#communication)
-   *  [Presentations](#presentations)
-      *  [Public presentation week 4](#public_pres_4)
-      *  [Presentation week 11](#pres_11)
-      *  [Presentation week ??](#pres_??)
-   *  [Feedback](#feedback)
-      *  [Received feedback from grou pmembers](#received_fb)
-      *  [Given feedback for group members](#given_fb)
-
-</details>
 ## Presentations <a name="presentations"></a>
 
 **Public presentation week 4** \
@@ -338,27 +327,27 @@ In the beginning of week eleven I gave the weekly presentation representing the 
 On Monday in the fourteenth week of the minor, I once again gave a presentation to inform the rest of the minor of the progress we made on our project. After a short overview of everything I was going to talk about, I gave a summary of what our project was about. Then I discussed the progress we had made since the week prior. After that I showed the definitive results of the OR-ensemble, seeing that I just informed everyone that the definitive feature selection was completed. To end the presentation I listed parts of the paper that still had to be written and explained a problem we have been facing when trying to test the model. Ending with if there were any questions, my third presentation was complete. If you want to take a look a the presentation slides I just briefly explained, the presentation is linked [here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2014%20presentation%20(14-12).pptx).
 
 
-# Received feedback from group members <a name="received_fb"></a>
+## Received feedback from group members <a name="received_fb"></a>
 
 <details>
    <summary>Click for received feedback from groupmembers</summary>
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
 </details>
 
-# Given feedback for groupmembers <a name="given_fb"></a>
+## Given feedback for groupmembers <a name="given_fb"></a>
 
 <details>
     <summary>Click for given feedback to group members per member</summary>
-#### Feedback for myself
+### Feedback for myself
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
-#### Feedback for Jasmijn
+### Feedback for Jasmijn
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_jasmijn.png)
-#### Feedback for Donna
+### Feedback for Donna
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_donna.png)
-#### Feedback for Beau
+### Feedback for Beau
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_beau.png)
-#### Feedback for Danny
+### Feedback for Danny
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_danny.png)
-#### Feedback for Tim
+### Feedback for Tim
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_tim.png)
 </details>
