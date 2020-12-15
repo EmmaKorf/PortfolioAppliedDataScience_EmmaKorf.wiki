@@ -6,6 +6,7 @@ Course: Applied Data Science \
 Project group: OrthoEyes 
 
 ### A short summary of our project
+///
 
 # Table of contents
 *  [Obligatory criteria](#obligatory_criteria)
@@ -13,6 +14,13 @@ Project group: OrthoEyes
    *  [Reflection on my own contribution to the project](#reflection_own)
    *  [Reflection on my own learning objectives](#reflection_learning)
    *  [Evaluation on the group project as a whole](#reflection_group_project)
+
+*  [Research Project](#research_project)
+   *  [Task definition](#task_definition)
+   *  [Evaluation](#evaluation)
+   *  [Conclusions](#conclusions)
+   *  [Planning](#planning)
+
 *  [Communication](#communication)
    *  [Feedback](#feedback)
       *  [Received feedback from groupmembers](#received_fb)
@@ -84,7 +92,25 @@ All the mandatory courses, advised courses and some extra courses that interest 
 ///
 
 # Research project <a name="research_project"></a>
-## Feedback <a name="feedback"></a>
+
+## Task definition <a name="task_definition"></a>
+Over the past three years, different project groups have worked on the project OrthoEyes. The final goal of the project is to classify individuals with different gradients of shoulder injuries, using a machine learning model and a camera. For this iteration of the project we are focusing on expanding and perfecting the OR-ensemble by searching for and implementing trustworthy and effective features. This is done by brainstorming features, evaluating the results of these features and their mathematical operations used, and medically justifying the useful features. We also want to make the model more trustworthy by cleaning and scaling the data which is used to train, validate and test the ensemble.
+
+
+
+The group and I wrote a 'Plan of Attack' which explains the goal, challenge, cause, target, result, planning, scope, consequences, conditions, and risks of this project in greater detail. To take a look at this entire document, [click here](). The parts I wrote in this document are: . I read and gave feedback on every paragraph and helped thinking and formulating the research questions. / /
+p.s. The research questions in the document differ from the research questions stated above, because after a couple of weeks we made small alterations in the focus of our study. The research questions in the attached document are not up to date, whilst the questions above in the text are the most recent version.
+
+## Evaluation <a name="evaluation"></a>
+///
+
+## Conclusions <a name="conclusions"></a>
+///
+
+# Planning <a name="planning"></a>
+
+
+
 ### Received feedback from groupmembers <a name="received_fb"></a>
 
 <details>
