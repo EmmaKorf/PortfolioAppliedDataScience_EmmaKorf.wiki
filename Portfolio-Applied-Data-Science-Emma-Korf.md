@@ -96,8 +96,8 @@ All the mandatory courses, advised courses and some extra courses that interest 
 ## Task definition <a name="task_definition"></a>
 Over the past three years, different project groups have worked on the project OrthoEyes. The final goal of the project is to classify individuals with different gradients of shoulder injuries, using a machine learning model and a camera. For this iteration of the project we are focusing on expanding and perfecting the OR-ensemble by searching for and implementing trustworthy and effective features. This is done by brainstorming features, evaluating the results of these features and their mathematical operations used, and medically justifying the useful features. We also want to make the model more trustworthy by cleaning and scaling the data which is used to train, validate and test the ensemble.
 
-**Main research question** \
-Which models can be added to the OR-ensemble to improve the ability to identify individuals as part of the correct patient group, using the existing data gained from a Flock of Birds system?
+**Main research question**
+* Which models can be added to the OR-ensemble to improve the ability to identify individuals as part of the correct patient group, using the existing data gained from a Flock of Birds system?
 _Sub-questions_ 
 * Based on the 3D animations from the Flock of Birds system, which features are promising for classifying shoulder injuries from a physio therapeutic perspective?
 * Based on the data from the Flock of Birds system, which features are promising for classifying shoulder injuries from a data science perspective? 
