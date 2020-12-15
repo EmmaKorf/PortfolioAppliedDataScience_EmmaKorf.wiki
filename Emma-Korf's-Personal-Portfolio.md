@@ -21,18 +21,8 @@ Project group: OrthoEyes
    *  [Conclusions](#conclusions)
    *  [Planning](#planning)
 
-*  [Communication](#communication)
-   *  [Feedback](#feedback)
-      *  [Received feedback from groupmembers](#received_fb)
-      *  [Given feedback for groupmembers](#given_fb)
-   *  [Presentations](#presentations)
-      *  [Public presentation week 4](#public_pres_4)
-      *  [Presentation week 11](#pres_11)
-      *  [Presentation week ??](#pres_??)
-*  [Communication](#communication)
-   *  [Plan of Attack](#poa)
-   *  [Documentation anomalies in the dataset](#doc_anomalies)
-   *  [Documentation of essence features of 'AB'](#essence_AB)
+
+
 *  [Predictive Analytics](#written_code_and_results)
    *  [Rotation matrices](#rotation_matrices)
       *  [Plotting the symmetry of the rotation in the shoulders](#code_sym_rot_shoulder)
@@ -47,6 +37,15 @@ Project group: OrthoEyes
          *  [Results of experiments, what are promising features?](#res_exp_vel_acc)
       *  [Angular velocity and acceleration](#angular_v_a)
          *  [Code for calculating angular velocity and acceleration and implementing in an experiment](#code_res_angular_v_a) 
+
+*  [Communication](#communication)
+   *  [Presentations](#presentations)
+      *  [Public presentation week 4](#public_pres_4)
+      *  [Presentation week 11](#pres_11)
+      *  [Presentation week ??](#pres_??)
+   *  [Feedback](#feedback)
+      *  [Received feedback from grou pmembers](#received_fb)
+      *  [Given feedback for group members](#given_fb)
 
 # Obligatory criteria <a name="obligatory_criteria"></a>
 ## Datacamp accomplishments <a name="datacamp"></a>
@@ -142,86 +141,23 @@ To plan the project, we used a Trello-board and a basic long term planing.
 
 <details>
    <summary>Click here to view both plannings and explanations</summary>
-The image below is a screenshot of the second version of the main planning Jamsijn made. It is a global overview of the project and what general tasks need to be completed by which dates. This general planning helped stay on track and guide us through the project, but I have found the trello page a lot more useful than the global planning. We used the trello page every day and updated it weekly, but left the longterm planning behind a little during the progress of the project. It did help us keep track of where we were in the progress and if we were not falling behind on our tasks.
-<img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/longterm_planning.png" width="640" height="350"/>
 
-I added an image of the Trello board below and will give a short explanation of how we used it. DataCamp courses and Jupyter assignments were organized chronologically and every member of the project group could tick off their name if they finished that assignment. Due dates were implemented to keep up with the schedule. There is a to do list, which covers all tasks that need to be done and due dates as soon as these are decided. Every monday morning after the daily standup and weekly presentations, we had a planning meeting to list new tasks and discuss the deadlines for each of these tasks. As soon as we divided the tasks among the members of the team, the tasks were added in Trello (adding a cover to clearly distinguish the aspect of the project the task relates to) and back to work we went. As soon as a task was started and work on, this task is moved to 'In progress', 'Bezig' in Dutch. When the task is done, the card is moved to 'Done', or 'Klaar' in Dutch and the deadline in ticked of. \
-Seeing that the Trello page was easy accessible for all member of the group and all lecturers, it seemed like a good idea to list the literature we used in Trello too, including the name of whom found the paper. Furthermore, the retrospectives are planned in Trello and the results of these meetings, along with a group picture, is added every week. The presentations are also planned, under the name 'Presentaties'. If there were any tasks put on hold for a while or random ideas that could be useful in the future, these are added under 'Overig'. Everyone was in charge of updating their own cards and most of the times, this went great. Sometimes people needed a nudge to keep up with the board, but overall it was a great way to keep a grasp of the progress.\
+**Long term planning**
+
+The image below is a screenshot of the second version of the main planning Jamsijn made. It is a global overview of the project and what general tasks need to be completed by which dates. This general planning helped stay on track and guide us through the project, but I have found the trello page a lot more useful than the global planning. We used the trello page every day and updated it weekly, but left the long term planning behind a little during the progress of the project. It did help us keep track of where we were in the progress and if we were not falling behind on our tasks.
+<img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/longterm_planning.png" width="640" height="350"/>
+\
+**Weekly planning with Trello**
+
+I added an image of the Trello board below and will give a short explanation of how we used it. DataCamp courses and Jupyter assignments were organized chronologically and every member of the project group could tick off their name if they finished that assignment. Due dates were implemented to keep up with the schedule. There is a to do list, which covers all tasks that need to be done and due dates as soon as these are decided. Every monday morning after the daily standup and weekly presentations, we had a planning meeting to list new tasks and discuss the deadlines for each of these tasks. As soon as we divided the tasks among the members of the team, the tasks were added in Trello (adding a cover to clearly distinguish the aspect of the project the task relates to) and back to work we went. As soon as a task was started and work on, this task is moved to 'In progress', 'Bezig' in Dutch. When the task is done, the card is moved to 'Done', or 'Klaar' in Dutch and the deadline in ticked of. 
+
+Seeing that the Trello page was easy accessible for all member of the group and all lecturers, it seemed like a good idea to list the literature we used in Trello too, including the name of whom found the paper. Furthermore, the retrospectives are planned in Trello and the results of these meetings, along with a group picture, is added every week. The presentations are also planned, under the name 'Presentaties'. If there were any tasks put on hold for a while or random ideas that could be useful in the future, these are added under 'Overig'. Everyone was in charge of updating their own cards and most of the times, this went great. Sometimes people needed a nudge to keep up with the board, but overall it was a great way to keep a grasp of the progress.
+
 <img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/trelloboard.png" width="640" height="350"/>
 
 
 </details>
 
-
-
-
-### Received feedback from group members <a name="received_fb"></a>
-
-<details>
-   <summary>Click for received feedback from groupmembers</summary>
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
-
-</details>
-
-### Given feedback for groupmembers <a name="given_fb"></a>
-
-<details>
-    <summary>Click for given feedback to groupmembers per member</summary>
-
-#### Feedback for myself
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
-#### Feedback for Jasmijn
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_jasmijn.png)
-#### Feedback for Donna
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_donna.png)
-#### Feedback for Beau
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_beau.png)
-#### Feedback for Danny
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_danny.png)
-#### Feedback for Tim
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_tim.png)
-
-</details>
-
-# Communication <a name="communication"><a/>
-## Plan of attack <a name="poa"><a/>
-
-<details>
-   <summary>Click to view the challenge and cause, and a link to the entire POA</summary>
-
-### Challenge and cause
-When making the plan of attack, we divided the parts of the document over each group member. I volunteered to write the challenge and the cause for the project. I added an image of these parts down below. 
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/challenge%20and%20cause.png)
-### Entire plan of attack
-If you would like to review the whole plan of attack, including the parts my group members wrote, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx).
-
-</details>
-
-## Documentation anomalies in the dataset <a name="doc_anomalies"><a/>
-Tim and Jasmijn were given the assignment to provide insight in were the anomalies in the dataset are. They did this by building some code and typing the results somewhere in the comments of that code. To provide some more oversight, I took a look at the code and formulated the anomalies properly. I took a screenshot of the document I made and added in the Teams files.
-
-<details>
-   <summary>Click for the documentation of anomilies in the dataset</summary>
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/documentation%20anomilies%20in%20dataset.png)
-
-</details>
-
-## Documentation of essence features of 'AB' <a name="essence_AB"><a/>
-In order to keep track of the great amount of combinations that can be made when trying out potential features, I kept a sort log of the feature combinations along with the used parameters. The results of the experiments are added as screenshots and the promising features are marked yellow. To get a better explanation, view the 'Results of experiments, what are promising features?' chapter of this Wiki. There I added all combinations that seem promising to add to the existing ensemble and explain what parameters were used etc.
-This document was a quick and dirty approach to keep track and show what features I had already checked. [Click here to view the document](!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!)
-
-## Presentations <a name="presentations"></a>
-### Public presentation week 4 <a name="public_pres_4"><a/>
-In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
-
-### Presentation week 11 <a name="pres_11"><a/>
-In the beginning of week eleven I gave the weekly presentation representing the group. Beginning with a short summary of what our project entails, continuing with the progress we made in the week after the last presentation. Then gave a short overview of the planning for this week, including the meeting with the project owner Jurriaan de Groot and continuing to analyse the features we have found in the last couple of weeks. The full presentation is linked here, to view in the GitHub code. There you can download it, if you would like to review the topics and/or slides I just mentioned.
-[Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2011%20presentation%20(16-11).pptx)
-
-### Presentation week ?? <a name="pres_??"><a/>
 
 
 # Predictive Analytics <a name="written_code_and_results"><a/>
@@ -378,3 +314,54 @@ The results of these features shown in the tables created by running the feature
 </details>
 
 
+
+
+# Communication
+
+*  [Communication](#communication)
+   *  [Presentations](#presentations)
+      *  [Public presentation week 4](#public_pres_4)
+      *  [Presentation week 11](#pres_11)
+      *  [Presentation week ??](#pres_??)
+   *  [Feedback](#feedback)
+      *  [Received feedback from grou pmembers](#received_fb)
+      *  [Given feedback for group members](#given_fb)
+
+</details>
+## Presentations <a name="presentations"></a>
+
+**Public presentation week 4**
+In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
+
+**Presentation week 11**
+In the beginning of week eleven I gave the weekly presentation representing the group. Beginning with a short summary of what our project entails, continuing with the progress we made in the week after the last presentation. Then gave a short overview of the planning for this week, including the meeting with the project owner Jurriaan de Groot and continuing to analyse the features we have found in the last couple of weeks. The full presentation is linked here, to view in the GitHub code. There you can download it, if you would like to review the topics and/or slides I just mentioned.
+[Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2011%20presentation%20(16-11).pptx)
+
+**Presentation week 14**
+On Monday in the fourteenth week of the minor, I once again gave a presentation to inform the rest of the minor of the progress we made on our project. After a short overview of everything I was going to talk about, I gave a summary of what our project was about. Then I discussed the progress we had made since the week prior. After that I showed the definitive results of the OR-ensemble, seeing that I just informed everyone that the definitive feature selection was completed. To end the presentation I listed parts of the paper that still had to be written and explained a problem we have been facing when trying to test the model. Ending with if there were any questions, my third presentation was complete. If you want to take a look a the presentation slides I just briefly explained, the presentation is linked [here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2014%20presentation%20(14-12).pptx).
+
+
+# Received feedback from group members <a name="received_fb"></a>
+
+<details>
+   <summary>Click for received feedback from groupmembers</summary>
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_groep_voor_emma.png)
+</details>
+
+# Given feedback for groupmembers <a name="given_fb"></a>
+
+<details>
+    <summary>Click for given feedback to group members per member</summary>
+#### Feedback for myself
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_emma.png)
+#### Feedback for Jasmijn
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_jasmijn.png)
+#### Feedback for Donna
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_donna.png)
+#### Feedback for Beau
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_beau.png)
+#### Feedback for Danny
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_danny.png)
+#### Feedback for Tim
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/360%20degree%20feedback/feedback_van_emma_voor_tim.png)
+</details>
