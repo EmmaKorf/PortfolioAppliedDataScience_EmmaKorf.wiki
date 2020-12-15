@@ -165,7 +165,7 @@ Seeing that the Trello page was easy accessible for all member of the group and 
 
 # Domain knowledge <a name="domain_knowledge"></a>
 ## Introduction to the subject field <a name="intro_to_sub_field"></a>
-///
+In this project we combine data scientific tools to apply to the medical field. Using a machine learning algorithm for a medical purpose brings some difficulties, because to trust a decision made by an algorithm the reasoning behind that decision needs to be clear and correct. By being able to retrieve the features on which an individual is categorized, the algorithm can be trusted for use in medical practices. 
 
 ## Literature research <a name="literature_research"></a>
 In the beginning of the minor the group and I were trying to establish the direction we wanted to go with our research and familiarizing ourselves with the subject at hand. As part of getting in touch with the project OrthoEyes and clearing up what was already done by previous iterations of the project, I read the paper of three previous groups that worked on this project.\
