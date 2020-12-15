@@ -1,9 +1,9 @@
 # Personal portfolio
 
-Name: Emma Korf \n
-Student number: 18070558 \n
-Course: Applied Data Science \n
-Project group: OrthoEyes \n
+Name: Emma Korf \
+Student number: 18070558 \
+Course: Applied Data Science \
+Project group: OrthoEyes \
 
 # Table of contents
 *  [Personal progress](#personal_progress)
