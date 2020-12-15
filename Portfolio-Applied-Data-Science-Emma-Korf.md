@@ -98,7 +98,7 @@ Over the past three years, different project groups have worked on the project O
 
 
 
-The group and I wrote a 'Plan of Attack' which explains the goal, challenge, cause, target, result, planning, scope, consequences, conditions, and risks of this project in greater detail. To take a look at this entire document, [click here](). The parts I wrote in this document are: . I read and gave feedback on every paragraph and helped thinking and formulating the research questions. \
+The group and I wrote a 'Plan of Attack' which explains the goal, challenge, cause, target, result, planning, scope, consequences, conditions, and risks of this project in greater detail. The parts I wrote in this document are: challenge and cause. I read and gave feedback on every paragraph and helped thinking and formulating the research questions. To take a look at this entire document, [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Plan%20of%20Attack.docx). 
 \
 p.s. The research questions in the document differ from the research questions stated above, because after a couple of weeks we made small alterations in the focus of our study. The research questions in the attached document are not up to date, whilst the questions above in the text are the most recent version.
 
