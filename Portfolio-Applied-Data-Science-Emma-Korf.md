@@ -61,9 +61,8 @@ Project group: OrthoEyes
 * Working with Dates and Times in Python : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate18.pdf)
 * Data Manipulation with pandas : [click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/certificate_1.pdf)
 
-
 <details>
-   <summary>Click for proof of all the DataCamp courses</summary>
+   <summary>Click for a brief look at all the completed DataCamp courses</summary>
 
 All the mandatory courses, advised courses and some extra courses that interest me are completed.  
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Datacamp%20Accomplishments/datacamp_proof1.png)
