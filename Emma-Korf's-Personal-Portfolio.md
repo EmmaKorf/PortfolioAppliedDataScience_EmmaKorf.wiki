@@ -40,11 +40,8 @@ Project group: OrthoEyes
 
 *  [Communication](#communication)
    *  [Presentations](#presentations)
-      *  [Public presentation week 4](#public_pres_4)
-      *  [Presentation week 11](#pres_11)
-      *  [Presentation week ??](#pres_??)
    *  [Feedback](#feedback)
-      *  [Received feedback from grou pmembers](#received_fb)
+      *  [Received feedback from group members](#received_fb)
       *  [Given feedback for group members](#given_fb)
 
 # Obligatory criteria <a name="obligatory_criteria"></a>
@@ -330,14 +327,14 @@ The results of these features shown in the tables created by running the feature
 </details>
 ## Presentations <a name="presentations"></a>
 
-**Public presentation week 4**
+**Public presentation week 4** \
 In week four of the minor the first public presentations were given. I gave the presentation to represent my project group, explained what our project was, what the goals are and how far we have come so far. Also I showed some results of plotting some features. The presentation I gave is linked here, to view in the GitHub code. There you can download it, if you would like to review. [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/public%20presentation.pptx)
 
-**Presentation week 11**
+**Presentation week 11** \
 In the beginning of week eleven I gave the weekly presentation representing the group. Beginning with a short summary of what our project entails, continuing with the progress we made in the week after the last presentation. Then gave a short overview of the planning for this week, including the meeting with the project owner Jurriaan de Groot and continuing to analyse the features we have found in the last couple of weeks. The full presentation is linked here, to view in the GitHub code. There you can download it, if you would like to review the topics and/or slides I just mentioned.
 [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2011%20presentation%20(16-11).pptx)
 
-**Presentation week 14**
+**Presentation week 14** \
 On Monday in the fourteenth week of the minor, I once again gave a presentation to inform the rest of the minor of the progress we made on our project. After a short overview of everything I was going to talk about, I gave a summary of what our project was about. Then I discussed the progress we had made since the week prior. After that I showed the definitive results of the OR-ensemble, seeing that I just informed everyone that the definitive feature selection was completed. To end the presentation I listed parts of the paper that still had to be written and explained a problem we have been facing when trying to test the model. Ending with if there were any questions, my third presentation was complete. If you want to take a look a the presentation slides I just briefly explained, the presentation is linked [here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2014%20presentation%20(14-12).pptx).
 
 
