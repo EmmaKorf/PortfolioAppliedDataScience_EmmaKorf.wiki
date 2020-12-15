@@ -138,7 +138,9 @@ For some more specific subjects, I did research on topics including rotation mat
 ///
 
 ## Planning <a name="planning"></a>
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/trelloboard.png =250x350)
+To plan the project, we used a Trello-board and a basic long term planing.
+
+<img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/trelloboard.png" width="400" height="250"/>
 
 
 ### Received feedback from group members <a name="received_fb"></a>
