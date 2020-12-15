@@ -138,7 +138,7 @@ For some more specific subjects, I did research on topics including rotation mat
 ///
 
 ## Planning <a name="planning"></a>
-///
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/trelloboard.png =250x350)
 
 
 ### Received feedback from group members <a name="received_fb"></a>
