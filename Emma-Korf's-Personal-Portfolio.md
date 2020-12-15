@@ -121,12 +121,13 @@ As for my job, I am still not really sure where I see myself working in the futu
 
 ### Reflection of my own research
 In the beginning of the minor the group and I were trying to establish the direction we wanted to go with our research and familiarizing ourselves with the subject at hand. As part of getting in touch with the project OrthoEyes and clearing up what was already done by previous iterations of the project, I read the paper of three previous groups that worked on this project.\
-**List of literature I read:**
+**Previous papers:**
 * [One-Sided Clissification for Interpretable Predictions](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/ortho.pdf) by Jeroen Vuurens, Tony Andrioli and Erwin de Vlugt
 * [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/Ortho_Eyes_Paper.pdf) by Arjun Sardjoe Missier, Lennart van Koppen, Brice Lang-Nguyen, Raphael Pickl, Hassan Ali, Eddie Versluis, Rachelle Kiepe, and Dr. Tony Andrioli
 * [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/paper_ortho_eyes2018-2019.pdf) by Kasper van der Hoofd, Luke de Keijzer, Vincent van den Oord, Rogier Zitman, and Dr. Tony Andrioli 
 
-For some more specific subjects, I did research on these topics (including rotation matrices, Euler angles, human joint motion)
+For some more specific subjects, I did research on topics including rotation matrices, Euler angles, and human joint motion. Most of the papers we found were not useful or usable for our project, which is why I did not include them in the list. These are some of the papers from which we gather a lot of information and used to get further in our project. \
+**Helpful papers I read:**
 * [Computing Euler angles from a rotation matrix](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/euler.pdf) by Gregory G. Slabaugh
 * [Euler Angle Formulas](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/EulerAngles.pdf) by David Eberly
 * [Three-Dimensional Rotation Matrices](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/rotation_12.pdf) from the Harvard syllabus for Mathematics of Modern Physics
