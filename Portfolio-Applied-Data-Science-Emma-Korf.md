@@ -112,16 +112,20 @@ The group and I wrote a 'Plan of Attack' which explains the goal, challenge, cau
 P.s. The research questions in the document differ from the research questions stated above, because after a couple of weeks we made small alterations in the focus of our study. The research questions in the attached document are not up to date, whilst the questions above in the text are the most recent version.
 
 ## Evaluation <a name="evaluation"></a>
-///
+To be quite honest, I started this minor because it sounded very interesting and cool to me and this was one of the few possibilities I had to escape from delay in my studies. I was not at all known with what Data Science entailed and what I would use it for in the rest of my career. Although I started this minor for kind of a mediocre reason, I learned a lot and came to really like the field of Data Science. So much so that I hope to give it a place in my future internships, studies and/or jobs.
+
+Maybe a cool thing to note is that I will be applying what I learned during this minor in my internship at ASML, in the semester right after this minor. Writing software is surely a part of my study, Mechatronics, but not that great of a section that I can do all my internships in Data Science. But for my first internship, I will be analyzing data and creating models to give an indication of the quality of the data. It is a really exciting opportunity to apply everything I learned from this minor and apply it at such a successful company as ASML. This also inspired me to seriously consider Data Science as a Master, because it combines my enthusiasm for writing code, mathematics and building a new and useful applications.
+
+As for my job, I am still not really sure where I see myself working in the future. It is hard for me to make such decisions, so I would rather keep studying and after completing my Bachelor continue with a master at the TU Delft. Maybe I will get more of an idea into where I would like to work during my internships. But for now, I am not sure what I want to do as a job and therefore am unsure if I will do something with Data Science at my job. The possibility is there, because I really enjoyed the project, working with data and models like we did, and coming to a great result at the end of the period. 
 
 ## Conclusions <a name="conclusions"></a>
 ///
 
-# Planning <a name="planning"></a>
+## Planning <a name="planning"></a>
+///
 
 
-
-### Received feedback from groupmembers <a name="received_fb"></a>
+### Received feedback from group members <a name="received_fb"></a>
 
 <details>
    <summary>Click for received feedback from groupmembers</summary>
