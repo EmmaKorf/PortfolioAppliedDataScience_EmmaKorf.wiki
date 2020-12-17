@@ -118,9 +118,6 @@ Maybe a cool thing to note is that I will be applying what I learned during this
 
 As for my job, I am still not really sure where I see myself working in the future. It is hard for me to make such decisions, so I would rather keep studying and after completing my Bachelor continue with a master at the TU Delft. Maybe I will get more of an idea into where I would like to work during my internships. But for now, I am not sure what I want to do as a job and therefore am unsure if I will do something with Data Science at my job. The possibility is there, because I really enjoyed the project, working with data and models like we did, and coming to a great result at the end of the period. 
 
-### Reflection of my own research
-///
-
 ## Conclusions <a name="conclusions"></a>
 ///
 
