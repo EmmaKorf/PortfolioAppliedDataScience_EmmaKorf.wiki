@@ -145,7 +145,10 @@ Seeing that the Trello page was easy accessible for all member of the group and 
 
 # Predictive Analysis <a name="predictive_analysis"></a>
 ## Selecting a model <a name="selecting_a_model"></a>
-///
+To ensure the audience who reads our paper that the OR-ensemble is an effective and better way to classify participants as patients and non patients, we compare the OR-ensemble to other methods. The five different approaches were divided among five members of the group. I was in charge of exploring the Support Vector Machine ensemble method. Some literature made the SVM ensemble method compelling to examine in this medical question, view the literature in the [Literature Research](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/wiki/Emma-Korf%27s-Personal-Portfolio/_edit#literature_research) chapter, paper 8 and 9. In these papers the SVM is used for medical classifying, one using images of different bateria and the other using information of the patient (like age, race, weight and height) to differentiate diabetes patients from pre-diabetes patients or patients without the disease.
+
+In both the papers, the SVM gave compelling results. In paper [8] the size of the data set is roughly the same, which is good news. The small data set we received to use during this project, caused some uncertainties up to this point. Seeing that they used a data set about the same size, it seems we could also use this approach.
+
 
 ## Configuring a model <a name="configuring_a_model"></a>
 ///
@@ -167,16 +170,18 @@ In this project we combine data scientific tools to apply to the medical field. 
 ## Literature research <a name="literature_research"></a>
 In the beginning of the minor the group and I were trying to establish the direction we wanted to go with our research and familiarizing ourselves with the subject at hand. As part of getting in touch with the project OrthoEyes and clearing up what was already done by previous iterations of the project, I read the paper of three previous groups that worked on this project.\
 **Previous papers:**
-* [One-Sided Clissification for Interpretable Predictions](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/ortho.pdf) by Jeroen Vuurens, Tony Andrioli and Erwin de Vlugt
-* [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/Ortho_Eyes_Paper.pdf) by Arjun Sardjoe Missier, Lennart van Koppen, Brice Lang-Nguyen, Raphael Pickl, Hassan Ali, Eddie Versluis, Rachelle Kiepe, and Dr. Tony Andrioli
-* [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/paper_ortho_eyes2018-2019.pdf) by Kasper van der Hoofd, Luke de Keijzer, Vincent van den Oord, Rogier Zitman, and Dr. Tony Andrioli 
+1. [One-Sided Clissification for Interpretable Predictions](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/ortho.pdf) by Jeroen Vuurens, Tony Andrioli and Erwin de Vlugt
+2. [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/Ortho_Eyes_Paper.pdf) by Arjun Sardjoe Missier, Lennart van Koppen, Brice Lang-Nguyen, Raphael Pickl, Hassan Ali, Eddie Versluis, Rachelle Kiepe, and Dr. Tony Andrioli
+3. [Kinematic analysis of shoulder motion for diagnostic purposes](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/paper_ortho_eyes2018-2019.pdf) by Kasper van der Hoofd, Luke de Keijzer, Vincent van den Oord, Rogier Zitman, and Dr. Tony Andrioli 
 
-For some more specific subjects, I did research on topics including rotation matrices, Euler angles, and human joint motion. Most of the papers we found were not useful or usable for our project, which is why I did not include them in the list. These are some of the papers from which we gather a lot of information and used to get further in our project. \
-**Helpful papers I read:**
-* [Computing Euler angles from a rotation matrix](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/euler.pdf) by Gregory G. Slabaugh
-* [Euler Angle Formulas](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/EulerAngles.pdf) by David Eberly
-* [Three-Dimensional Rotation Matrices](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/rotation_12.pdf) from the Harvard syllabus for Mathematics of Modern Physics
-* [ISB recommendation on definitions of joint coordinate systems ofvarious joints for the reporting of human joint motion—Part II:shoulder, elbow, wrist and hand](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/Wu_etal_2005%20(1).pdf) by Ge Wua, Frans C.T. van der Helmb, H.E.J.(DirkJan)Veeger, Mohsen Makhsouse, Peter Van Royf, Carolyn Angling, Jochem Nagelsh, Andrew R. Kardunai, Kevin McQuadej, Xuguang Wangk, Frederick W. Wernerl, and Bryan Buchholz
+For some more specific subjects, I did research on topics including rotation matrices, Euler angles, and Support Vector Machines. Most of the papers we found were not useful or usable for our project, which is why I did not include them in the list. These are some of the papers from which we gather a lot of information and used to get further in our project. \
+**Helpful papers I read:** \
+4. [Computing Euler angles from a rotation matrix](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/euler.pdf) by Gregory G. Slabaugh \
+5. [Euler Angle Formulas](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/EulerAngles.pdf) by David Eberly \
+6. [Three-Dimensional Rotation Matrices](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/rotation_12.pdf) from the Harvard syllabus for Mathematics of Modern Physics \
+7. [ISB recommendation on definitions of joint coordinate systems ofvarious joints for the reporting of human joint motion—Part II:shoulder, elbow, wrist and hand](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Literature%20(%2Bnotes)/Wu_etal_2005%20(1).pdf) by Ge Wua, Frans C.T. van der Helmb, H.E.J.(DirkJan)Veeger, Mohsen Makhsouse, Peter Van Royf, Carolyn Angling, Jochem Nagelsh, Andrew R. Kardunai, Kevin McQuadej, Xuguang Wangk, Frederick W. Wernerl, and Bryan Buchholz \
+8. [Classification of Medical Images Using Support Vector Machine](http://www.ipcsit.com/vol4/12-ICINT2011T052.pdf) by Vanitha.L. and Venmathi.A. \
+9. [Application of support vector machine modeling for prediction of common diseases: the case of diabetes and pre-diabetes](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/1472-6947-10-16) by Wei Yu, Tiebin Liu, Rodolfo Valdez, Marta Gwinn and Muin J Khoury 
 
 ## Terminology <a name="terminology"></a>
 <img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/shoulder_joint.png" width="640" height="450" />
