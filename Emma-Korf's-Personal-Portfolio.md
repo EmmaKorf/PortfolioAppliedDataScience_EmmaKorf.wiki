@@ -144,23 +144,42 @@ Seeing that the Trello page was easy accessible for all member of the group and 
 </details>
 
 # Predictive Analysis <a name="predictive_analysis"></a>
+
+To view the code used to configure, train, evaluate the model, tune the hyper parameters and visualize the outcome of the model, click on one of the links below. 
+[Code for the first model (category 2, 3 and 4 vs 1)]()
+[Code for the second model (category 3 and 4 vs 2)]()
+
 ## Selecting a model <a name="selecting_a_model"></a>
-To ensure the audience who reads our paper that the OR-ensemble is an effective and better way to classify participants as patients and non patients, we compare the OR-ensemble to other methods. The five different approaches were divided among five members of the group. I was in charge of exploring the Support Vector Machine ensemble method. Some literature made the SVM ensemble method compelling to examine in this medical question, view the literature in the [Literature Research](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/wiki/Emma-Korf%27s-Personal-Portfolio/_edit#literature_research) chapter, paper 8 and 9. In these papers the SVM is used for medical classifying, one using images of different bateria and the other using information of the patient (like age, race, weight and height) to differentiate diabetes patients from pre-diabetes patients or patients without the disease.
+To ensure the audience who reads our paper that the OR-ensemble is an effective and better way to classify participants as patients and non patients, we compare the OR-ensemble to other methods. The five different approaches were divided among five members of the group. I was in charge of exploring the Support Vector Machine ensemble method. Some literature made the SVM ensemble method compelling to examine in this medical question, view the literature in the [Literature Research](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/wiki/Emma-Korf%27s-Personal-Portfolio/_edit#literature_research) chapter, paper 8 and 9. In these papers the SVM is used for medical classifying, one using images of different bacteria and the other using information of the patient (like age, race, weight and height) to differentiate diabetes patients from pre-diabetes patients or patients without the disease.
 
 In both the papers, the SVM gave compelling results. In paper [8] the size of the data set is roughly the same, which is good news. The small data set we received to use during this project, caused some uncertainties up to this point. Seeing that they used a data set about the same size, it seems we could also use this approach.
 
-
 ## Configuring a model <a name="configuring_a_model"></a>
-///
+To compare the SVM and the OR-ensemble correctly, the SVM has to be in his optimal form which means that the hyper parameters need to be tuned. 
+First, the OR-ensemble separates Category_2, 3 and 4 from Category_1, which parts the patients from the non patients. Then, Category_3 and 4 are separated from Category_2. This means there are two OR-ensembles. Therefore there need to be two SVMs. The hyper parameters differ per model.
 
 ## Training a model <a name="training_a_model"></a>
-///
+The model is trained using StratifiedKFold, because the data set was quite small and this makes sure that the data is used optimally. The 'training data' is used to train the model and the 'test data' is used to validate the model.
 
 ## Evaluating a model <a name="evaluating_a_model"></a>
-///
+The quality of the model can be evaluated by taking a look at the average of the precision, accuracy and recall of the model. The test set, which was set apart before the creation of the model, is used to test the model on unseen data. Three participants per category were excluded in the training and validating progress, which make up the test data. The same test data is used for the OR-ensemble, SVMs, and other ensembles we created.
+***
+**2-3-4 / 1** \
+Precision : 0.93 \
+Recall : 0.92 \
+Accuracy : 0.92 
+
+The scores of the first model created were quite good. Acceptable results for in the medical field, resembling a trustworthy classifying method. The scores were less great than those of the OR-ensemble, with a precision of 1.0 and recall and accuracy of 0.98.
+***
+**3-4 / 2** \
+Precision : 0.40 \
+Recall : 0.63 \
+Accuracy : 0.63 
+
+For the second model, the scores were less impressive. Seeing the Support Vector Machine divides the data among two groups the precision is terrible. Worse than a unbiased coin toss, which is just unacceptable in the medical field. Both the recall and accuracy of the SVM did not exceed the OR-ensemble, while the OR-ensemble still scores a precision of 1.0. The SVM did not stand a chance in this case, but the point we wanted to exaggerate by comparing the OR-ensemble to other methods is once again done. This time by showing that the results of the SVM model just do not compare to the quality of the OR-ensemble. 
 
 ## Visualizing the outcome of the model <a name="visualizing_the_outcome"></a>
-///
+The model 
 
 
 # Domain knowledge <a name="domain_knowledge"></a>
