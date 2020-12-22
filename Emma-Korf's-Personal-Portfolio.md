@@ -82,7 +82,44 @@ All the mandatory courses, advised courses and some extra courses that interest 
 </details>
 
 ## Reflection on my own contribution to the project <a name="reflection_own"></a>
-///
+### Situation
+Do to the pandemic going on while this minor lasted, the circumstances where very different than what we had been used to. Sitting at home all days of the week and working on the project with no obligation to wake up early for a class or a meeting at school. Personally I did not have much trouble adjusting to the situation, because I always have been an individual determined student who plans ahead as to have enough time near the deadline of a project or test. Of course it is hard to not see everyone and some days I felt like sleeping in, because there is no actual pressure to show up on time and prepared. Not having a decent schedule or plan during these weird times, made me quite worried about the progress we were making in the beginning of the project. Some members related to this feeling and all members found it would be best for us to make our own schedule. So we did. Every day at 9:30 the daily stand up meeting would start, where we discuss which tasks we were working on, the progress made the day before and what was on the agenda for the day. 
+
+### Tasks
+Some of the most significant tasks I worked on are: 
+* rotation matrices
+* plotting velocity and acceleration in each axis
+* cleaning part of the data
+* linearSVC
+* feature selection 
+* writing parts of the paper
+* personal progress (presentations, datacamp, literature study)
+
+### Activities
+While working with the rotation matrices Danny and I researched how they work, figured out how they worked, visualized the matrices in our data set, brainstormed features based on these visualizations and drew conclusions based on the results we saw. While doing these tasks, we alternated who programmed and who watched what the other was doing, while giving suggestions and ideas. 
+
+As for the second thing on the list, Donna and I calculated the velocity and acceleration of the movement of a particular participant, visualized the v and a, and concluded the worth of this feature based on our findings. I programmed everything, while Donna watched what I was doing, asked questions and gave suggestions. 
+
+Thirdly, Danny, Donna, Jasmijn and I manually cleaned the whole data set. The girls visualized every movement by every person, dividing the categories among themselves (me: Category_1 and Category_2, Donna: Category_3, Jasmijn: Category_4), and logged the frame numbers where the movement actually started and stopped. Danny implemented the tables filled with start and stop frames and wrote a program to slice every movement correctly. Cutting out the noise helped a lot, seeing that the results of the OR-ensemble improved. The change in results proved that slicing the data made a positive change in the reliability of the data. 
+
+Researching the SVM model and applying this to our data set was my biggest individual task. I started with choosing the LinearSVC model, followed by conducting a literature study to support the choice for this model, tuning the hyper parameters, visualizing the results using the optimal parameters, writing a piece for the paper and drawing conclusions based on the results of the model. 
+
+The progress of feature selection began with brainstorming features, which was a task completed by the whole project group. I started to keep track of the ideas and their reasoning. With 279 possible features on the table, Danny and I were in charge of slimming this down to the best features who do not measure protocol. I kept track of discarded features, while we were sorting through all the features evaluating their significance and quality. Danny did most of the programming while we discussed the results and conclusions together. I kept a log of what features were not useful and the reason behind the termination and creating a clear table of which features are used (added in the appendix of the paper). 
+
+My main additions to our paper are the calculations chapter, which I wrote myself and applied feedback (by all group members but mostly Jasmijns comments). Also I continued writing the medical justification of the features (basis was written by Jasmijn). I wrote the linear support vector machine paragraph mentioned earlier by myself. The future research paragraph is also completely written by me.
+
+Lastly, a short summary of the personal tasks I completed this semester. I presented one public presentation and two weekly presentations, completed all mandatory data camp assignments and more, conducted a basic literature study in our field (including papers from earlier iterations of this project and finding similar articles).
+
+### Results
+Some of the most important results I received during the project were the following. After two weeks of working with the rotation matrices, we concluded to not use any of the features based on the matrices. During a meeting with our project owner, Jurriaan de Groot, he told us that significant calculations had to be applied on the matrices to result in usable features. These calculations were in no way available to our project, so we decided to abandon the research we had spent two weeks on. Quite a disappointment to have to conclude that the work done in those two weeks could have been spent more efficiently, elsewhere. \
+The results of the feature selection were very satisfying. It was a lot of work to analyse all 279 features we started with, but after completing the selection the results of the OR-ensemble were impressing. This proved the time spent on selecting the right features, was well worth it. \
+The results of the linearSVC model were delightful too. After spending quite a lot of time on my own model, the precision, accuracy and recall scores were quite high compared to the other ensemble methods we researched and applied on our data. This verifies the quality of the chosen hyper parameters.
+
+### Reflection
+During this project I not only learned a great deal about programming in Python, machine learning models, implementing those and what the results mean, but also how to address feelings about the collaboration. It was hard to work with people with a different mindset regarding this project and school in general. I show up every day to achieve as much as I can, no matter how much of my time and energy it costs. While this can be a great thing, it 
+unconsciously results in high expectations for fellow group members. Debating about the quality of the paper and how much time should be spent on perfecting it, was therefor a topic of conversation that came forth one to many times. \
+On a more positive note, during the project I learned to ask every question I have and that I would not be judged. In my previous projects, this has been different and since not understanding every thing about the project and progress makes me quite insecure, it is really nice if group members patiently explain every thing you ask. In the future I will strive to never be ashamed to ask a question. \
+Also, I learned to let go of the reins and not be project leader. Actually, we didn't have a specific leader for the whole duration of the project. Danny was scrum master and therefore was in charge of leading meeting. More than that kind of leadership wasn't needed. I had kind of a hard time adjusting to this, since I can be quite the control freak and like to be in charge so I know it is in the hands of someone that wants to achieve the best. This wasn't necessary during the project, which was kind of an relief since all the pressure of being in charge of a project was non existent. 
 
 ## Reflection on my own learning objectives <a name="reflection_learning  "></a>
 ///
