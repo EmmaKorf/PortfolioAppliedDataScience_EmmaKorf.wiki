@@ -144,6 +144,7 @@ The concept of a literature study was relatively new to me, so it was a bit of w
 Being the only one working on the SVM task, forced me to carry out the whole process needed to build, train and evaluate a model. At first it seemed like a hard task, to have to do all of this on my own. But I realized that since I will be alone while I have to build, train and evaluate a ML model at my internship, it would be good to start now. During this project I never truly worked alone, because I could always go to someone for help if I needed it. Beau and Danny especially always replied to a question in every form, a text message or just a spoken question during the day. It turned out that I didn't need much help building the SVM model and deciding to use the linear SVC instead. The internet contained all the answers I needed and it felt good to be dependent on my judgement and everything eventually turning out right. 
 
 ### Results 
+The results of my model were quite high, and the code linked in [Predictive Analysis chapter](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/wiki/Emma-Korf's-Personal-Portfolio#predictive_analysis) proves that I can build, train, test and evaluate a model to the full extend needed.
 
 ### Reflection
 In retrospect I didn't have to be so scared of judgement and not being right the first time. I am a part of this project group because I want to learn about the topics we discuss, so there should be no shame in asking about a subject. 
