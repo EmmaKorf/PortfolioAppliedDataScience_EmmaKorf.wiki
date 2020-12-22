@@ -182,7 +182,7 @@ Seeing that the Trello page was easy accessible for all member of the group and 
 
 # Predictive Analysis <a name="predictive_analysis"></a>
 
-To view the code used to configure, train, evaluate the model, tune the hyper parameters and visualize the outcome of the model, click on one of the links below. 
+To view the code used to configure, train, evaluate the model, tune the hyper parameters and visualize the outcome of the model, click on one of the links below. \
 [Code for the first model (category 2, 3 and 4 vs 1)](https://datascience.hhs.nl:8888/user/18070558/notebooks/ortho20/Emma/SVC%20(support%20vector%20classification%20model)%20(2%2C3%2C4%20vs%201).ipynb#) \
 [Code for the second model (category 3 and 4 vs 2)]()
 
@@ -190,6 +190,8 @@ To view the code used to configure, train, evaluate the model, tune the hyper pa
 To ensure the audience who reads our paper that the OR-ensemble is an effective and better way to classify participants as patients and non patients, we compare the OR-ensemble to other methods. The five different approaches were divided among five members of the group. I was in charge of exploring the Support Vector Machine ensemble method. Some literature made the SVM ensemble method compelling to examine in this medical question, view the literature in the [Literature Research](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/wiki/Emma-Korf%27s-Personal-Portfolio/_edit#literature_research) chapter, paper 8 and 9. In these papers the SVM is used for medical classifying, one using images of different bacteria and the other using information of the patient (like age, race, weight and height) to differentiate diabetes patients from pre-diabetes patients or patients without the disease.
 
 In both the papers, the SVM gave compelling results. In paper [8] the size of the data set is roughly the same, which is good news. The small data set we received to use during this project, caused some uncertainties up to this point. Seeing that they used a data set about the same size, it seems we could also use this approach.
+
+A similar model to the SVM, is the linearSVC model. These work mostly the same. The difference is that the linearSVC is capable of performing multi-class classification on a data set using a 'one vs rest' method. The SVM uses a 'one vs one' methodology and since the first kind of classification is wished in the case of our project, this is the model that I chosen to implement.
 
 ## Configuring a model <a name="configuring_a_model"></a>
 To compare the SVM and the OR-ensemble correctly, the SVM has to be in his optimal form which means that the hyper parameters need to be tuned. 
@@ -216,8 +218,12 @@ Accuracy : 0.63
 For the second model, the scores were less impressive. Seeing the Support Vector Machine divides the data among two groups the precision is terrible. Worse than a unbiased coin toss, which is just unacceptable in the medical field. Both the recall and accuracy of the SVM did not exceed the OR-ensemble, while the OR-ensemble still scores a precision of 1.0. The SVM did not stand a chance in this case, but the point we wanted to exaggerate by comparing the OR-ensemble to other methods is once again done. This time by showing that the results of the SVM model just do not compare to the quality of the OR-ensemble. 
 
 ## Visualizing the outcome of the model <a name="visualizing_the_outcome"></a>
-The model 
+The hyper parameters of the model were tuned by visualizing the results (precision, recall and accuracy), among a range of values for the parameter C. 
 
+As can be seen in the left plot, the optimal results are reached at a value of 10^-1. Therefore, the hyper parameter for the model, which differentiates category 2, 3 and 4 from category 1, is set to C = 0.1. On the right, the values of the results peak at the value of 10^1, which is why the parameter is set to C = 10 for the model that differentiates category 3 and 4 from category 2.
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/results_svc_234_1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/results_svc_34_2.png)
 
 # Domain knowledge <a name="domain_knowledge"></a>
 ## Introduction to the subject field <a name="intro_to_sub_field"></a>
