@@ -83,7 +83,7 @@ All the mandatory courses, advised courses and some extra courses that interest 
 
 ## Reflection on my own contribution to the project <a name="reflection_own"></a>
 ### Situation
-Do to the pandemic going on while this minor lasted, the circumstances where very different than what we had been used to. Sitting at home all days of the week and working on the project with no obligation to wake up early for a class or a meeting at school. Personally I did not have much trouble adjusting to the situation, because I always have been an individual determined student who plans ahead as to have enough time near the deadline of a project or test. Of course it is hard to not see everyone and some days I felt like sleeping in, because there is no actual pressure to show up on time and prepared. Not having a decent schedule or plan during these weird times, made me quite worried about the progress we were making in the beginning of the project. Some members related to this feeling and all members found it would be best for us to make our own schedule. So we did. Every day at 9:30 the daily stand up meeting would start, where we discuss which tasks we were working on, the progress made the day before and what was on the agenda for the day. 
+Do to the pandemic going on while this minor lasted, the circumstances where very different than what we were used to. Sitting at home all days of the week, working on the project with no obligation to wake up early for a class or a meeting at school. Personally I did not have as much trouble adjusting to the situation as others, because I always have been an individual determined student who plans ahead, to have enough time near the deadline of a project or test. Of course it is hard to not see everyone and some days I felt like sleeping in, because there is no actual pressure to show up on time and prepared. Not having a decent schedule or plan during these weird times, made me quite worried about the progress we were making in the beginning of the project. Some members related to this feeling and all members found it would be best for us to make our own schedule. So we did. Every day at 9:30 the daily stand up meeting would start, where we discuss which tasks we were working on, the progress made the day before and what was on the agenda for the day. 
 
 ### Tasks
 Some of the most significant tasks I worked on are: 
@@ -96,15 +96,15 @@ Some of the most significant tasks I worked on are:
 * personal progress (presentations, datacamp, literature study)
 
 ### Activities
-While working with the rotation matrices Danny and I researched how they work, figured out how they worked, visualized the matrices in our data set, brainstormed features based on these visualizations and drew conclusions based on the results we saw. While doing these tasks, we alternated who programmed and who watched what the other was doing, while giving suggestions and ideas. 
+While working with the rotation matrices Danny and I figured out how they worked, visualized the matrices in our data set, brainstormed features based on these visualizations and drew conclusions based on the results we saw. While doing these tasks, we alternated who programmed and who watched what the other was doing, while giving suggestions and ideas. 
 
 As for the second thing on the list, Donna and I calculated the velocity and acceleration of the movement of a particular participant, visualized the v and a, and concluded the worth of this feature based on our findings. I programmed everything, while Donna watched what I was doing, asked questions and gave suggestions. 
 
-Thirdly, Danny, Donna, Jasmijn and I manually cleaned the whole data set. The girls visualized every movement by every person, dividing the categories among themselves (me: Category_1 and Category_2, Donna: Category_3, Jasmijn: Category_4), and logged the frame numbers where the movement actually started and stopped. Danny implemented the tables filled with start and stop frames and wrote a program to slice every movement correctly. Cutting out the noise helped a lot, seeing that the results of the OR-ensemble improved. The change in results proved that slicing the data made a positive change in the reliability of the data. 
+Thirdly, Danny, Donna, Jasmijn and I manually cleaned the whole data set. The girls visualized every movement by every person, dividing the categories among themselves (me: Category_1 and Category_2, Donna: Category_3, Jasmijn: Category_4), and logged the frame numbers where the movements actually started and stopped. Danny implemented the tables filled with start and stop frames and wrote a program to slice every movement correctly. Cutting out the noise helped a lot, seeing that the results of the OR-ensemble improved. The change in results proved that slicing the data made a positive change in the reliability of the data. 
 
-Researching the SVM model and applying this to our data set was my biggest individual task. I started with choosing the LinearSVC model, followed by conducting a literature study to support the choice for this model, tuning the hyper parameters, visualizing the results using the optimal parameters, writing a piece for the paper and drawing conclusions based on the results of the model. 
+Researching the SVM model and applying this to our data set was my biggest individual task. I started by choosing the LinearSVC model, followed by conducting a literature study to support the choice for this model, tuning the hyper parameters, visualizing the results using the optimal parameters, writing a piece for the paper and drawing conclusions based on the results of the model. 
 
-The progress of feature selection began with brainstorming features, which was a task completed by the whole project group. I started to keep track of the ideas and their reasoning. With 279 possible features on the table, Danny and I were in charge of slimming this down to the best features who do not measure protocol. I kept track of discarded features, while we were sorting through all the features evaluating their significance and quality. Danny did most of the programming while we discussed the results and conclusions together. I kept a log of what features were not useful and the reason behind the termination and creating a clear table of which features are used (added in the appendix of the paper). 
+The progress of feature selection began with brainstorming features, which was a task completed by the whole project group. I started to keep track of the ideas and their reasoning. With 279 possible features on the table, Danny and I were in charge of slimming this down to the best features, who do not measure protocol. I kept track of discarded features, while we were sorting through all the features evaluating their significance and quality. Danny did most of the programming while we discussed the results and conclusions together. I kept a log of what features were not useful and the reason behind the termination and creating a clear table of which features are used (added in the appendix of the paper). 
 
 My main additions to our paper are the calculations chapter, which I wrote myself and applied feedback (by all group members but mostly Jasmijns comments). Also I continued writing the medical justification of the features (basis was written by Jasmijn). I wrote the linear support vector machine paragraph mentioned earlier by myself. The future research paragraph is also completely written by me.
 
@@ -115,7 +115,19 @@ Some of the most important results I received during the project were the follow
 
 The results of the feature selection were very satisfying. It was a lot of work to analyse all 279 features we started with, but after completing the selection the results of the OR-ensemble were impressing. This proved the time spent on selecting the right features, was well worth it. 
 
+**OR-ensemble 2-3-4/1** \
+f=1.45 \
+Precision - 1.00 \
+Recall - 0.98 \
+Accuracy - 0.98 
+
 The results of the linearSVC model were delightful too. After spending quite a lot of time on my own model, the precision, accuracy and recall scores were quite high compared to the other ensemble methods we researched and applied on our data. This verifies the quality of the chosen hyper parameters.
+
+**LinearSVC 2-3-4/1** \
+c=10 \
+Precision - 0.93 \
+Recall - 0.92 \
+Accuracy - 0.92  
 
 ### Reflection
 During this project I not only learned a great deal about programming in Python, machine learning models, implementing those and what the results mean, but also how to address feelings about the collaboration. It was hard to work with people with a different mindset regarding this project and school in general. I show up every day to achieve as much as I can, no matter how much of my time and energy it costs. While this can be a great thing, it 
@@ -210,7 +222,7 @@ Maybe a cool thing to note is that I will be applying what I learned during this
 As for my job, I am still not really sure where I see myself working in the future. It is hard for me to make such decisions, so I would rather keep studying and after completing my Bachelor continue with a master at the TU Delft. Maybe I will get more of an idea into where I would like to work during my internships. But for now, I am not sure what I want to do as a job and therefore am unsure if I will do something with Data Science at my job. The possibility is there, because I really enjoyed the project, working with data and models like we did, and coming to a great result at the end of the period. 
 
 ## Conclusions <a name="conclusions"></a>
-///
+The main conclusion we have drawn, is that the OR-ensemble is a dependable model to classify patients. The results of OR1 (2/3/4 and 1) are high enough to satisfy the medical field, and OR2 (3/4 and 2) maintains a precision of 1.0. This means, though the results are significantly less impressive, all the patients that are classified as patients with tears, are sure to suffer from tears in their rotator cuffs. 
 
 ## Planning <a name="planning"></a>
 To plan the project, we used a Trello-board and a basic long term planing.
