@@ -300,8 +300,8 @@ The hyper parameters of the model were tuned by visualizing the results (precisi
 
 As can be seen in the left plot, the optimal results are reached at a value of 10^-1. Therefore, the hyper parameter for the model, which differentiates category 2, 3 and 4 from category 1, is set to C = 0.1. On the right, the values of the results peak at the value of 10^1, which is why the parameter is set to C = 10 for the model that differentiates category 3 and 4 from category 2.
 
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/results_svc_234_1.png)
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/results_svc_34_2.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/svc_results_train_234_1.png)
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/svc_results_train_34_2.png)
 
 # Domain knowledge <a name="domain_knowledge"></a>
 ## Introduction to the subject field <a name="intro_to_sub_field"></a>
