@@ -329,7 +329,12 @@ For some more specific subjects, I did research on topics including rotation mat
 9. [Application of support vector machine modeling for prediction of common diseases: the case of diabetes and pre-diabetes](https://bmcmedinformdecismak.biomedcentral.com/articles/10.1186/1472-6947-10-16) by Wei Yu, Tiebin Liu, Rodolfo Valdez, Marta Gwinn and Muin J Khoury 
 
 ## Terminology <a name="terminology"></a>
+
+During the project, it was important for the members of the group OrthoEyes to gain a basic understanding of the structure of the shoulder. With that knowlegde came some words we began to use quite frequently, to specify movement or places within the shoulder. In the image below you can see all the names of the bones, muscles and tendons we used often. 
+
 <img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/shoulder_joint.png" width="640" height="450" />
+
+Also it might be useful to clearly explain what the OR-ensemble is. The OR-ensemble is a gathering of one-sided logistic regression models, combined using a Boolean-OR operator. The models within the ensemble are basic models which are based on one feature. Because the combination is made using an OR-operator, only features which the models results into a precision of 1.0 are added and the final precision of the model can be guaranteed to result in 1.0 as well. Of course this is only true when testing with data used while training. This is true, because the features implemented in the ensemble are based on the outcome of the separate models, which are created using the training data. 
 
 # Data preprocessing <a name="data_preprocessing"></a>
 ## Data exploration <a name="data_exploration"></a>
