@@ -249,8 +249,8 @@ Seeing that the Trello page was easy accessible for all member of the group and 
 # Predictive Analysis <a name="predictive_analysis"></a>
 
 To view the code used to configure, train, evaluate the model, tune the hyper parameters and visualize the outcome of the model, click on one of the links below. \
-[Code for the first model (category 2, 3 and 4 vs 1)](https://datascience.hhs.nl:8888/user/18070558/notebooks/ortho20/Emma/SVC%20(support%20vector%20classification%20model)%20(2%2C3%2C4%20vs%201).ipynb#) \
-[Code for the second model (category 3 and 4 vs 2)]()
+[Code for the first model (category 2, 3 and 4 vs 1)](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/SVC%20(support%20vector%20classification%20model)%20(2%2C3%2C4%20vs%201)%20(1).ipynb) \
+[Code for the second model (category 3 and 4 vs 2)](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/SVC%20(support%20vector%20classification%20model)%20(3%2C%204%20vs%202)%20(1).ipynb)
 
 ## Selecting a model <a name="selecting_a_model"></a>
 To ensure the audience who reads our paper that the OR-ensemble is an effective and better way to classify participants as patients and non patients, we compare the OR-ensemble to other methods. The five different approaches were divided among five members of the group. I was in charge of exploring the Support Vector Machine ensemble method. Some literature made the SVM ensemble method compelling to examine in this medical question, view the literature in the [Literature Research](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/wiki/Emma-Korf%27s-Personal-Portfolio/_edit#literature_research) chapter, paper 8 and 9. In these papers the SVM is used for medical classifying, one using images of different bacteria and the other using information of the patient (like age, race, weight and height) to differentiate diabetes patients from pre-diabetes patients or patients without the disease.
