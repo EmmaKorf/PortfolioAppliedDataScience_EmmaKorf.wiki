@@ -301,9 +301,11 @@ The hyper parameters of the model were tuned by visualizing the results (precisi
 As can be seen in the '3, 4 vs 2'-plot, the optimal results are reached at a value of 10^0. Therefore, the hyper parameter for the model, which differentiates category 2, 3 and 4 from category 1, is set to C = 1. On the right, the values of the results peak at the value of 10^1, which is why the parameter is set to C = 10 for the model that differentiates category 3 and 4 from category 2.
 
 **2, 3, 4 vs 1**
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/svc_results_train_234_1.png)
 
 **3, 4 vs 2**
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/svc_results_train_34_2.png)
 
 # Domain knowledge <a name="domain_knowledge"></a>
@@ -357,7 +359,6 @@ In the beginning of week eleven I gave the weekly presentation representing the 
 
 **Presentation week 14** \
 On Monday in the fourteenth week of the minor, I once again gave a presentation to inform the rest of the minor of the progress we made on our project. After a short overview of everything I was going to talk about, I gave a summary of what our project was about. Then I discussed the progress we had made since the week prior. After that I showed the definitive results of the OR-ensemble, seeing that I just informed everyone that the definitive feature selection was completed. To end the presentation I listed parts of the paper that still had to be written and explained a problem we have been facing when trying to test the model. Ending with if there were any questions, my third presentation was complete. If you want to take a look a the presentation slides I just briefly explained, the presentation is linked [here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/Presentations/Week%2014%20presentation%20(14-12).pptx).
-
 
 ## Writing the paper <a name="paper"></a>
 While writing the paper I mainly focused on the Medical Justification and Calculations of the Feature Selection and the Future Research chapters. Jasmijn wrote the first version of the Medical Justification, and I completed it by altering the text where needed, organizing the content and improving the used language and structure of the sentences. I wrote the Calculations of the features myself and revised those myself. Other member of the group added comments if they had suggestions or commentary, which I implemented if needed. Same goes for the Future Research, which I wrote myself and altered where needed. \
