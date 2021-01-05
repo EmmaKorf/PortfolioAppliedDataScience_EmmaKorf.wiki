@@ -347,7 +347,9 @@ This is a visual created by the 'Visualize factor' code written by Beau. As you 
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/visualize_factor.png)
 
-https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/visualize_factor1.png
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/visualize_factor1.png)
+
+The second example is not so great, due to the fact that the results for the control group were distributed among a larger range. To achieve a precision of 1.0 with this feature, the parameter should be set high. This automatically means, in this specific case, that there will not be many patients of the rest group that are classified by this feature. The added value of the feature will not be very big.
 
 ## Data cleansing <a name="data_cleansing"></a>
 After analyzing the data we received, we came to the conclusion that it was best to clean the data. We chosen to do this by hand, since the data set we received was small and fairly straight forward. Also it was important for a human eye to take a look at the scenarios in the data, because sometimes unexpected moves were made by the patient. It was easy for group members to recognize this, and take care of this in a way we wanted instead of letting an algorithm decide when to slice. 
@@ -362,7 +364,9 @@ The data is transformed, scaled, because we observed that the range of motion di
 Outliers are removed as explained in the chapter Data exploration. And there were no missing values in our data set. Some participants did not complete all exercises, so those people were deleted from the data set. 
 
 ## Data explanation <a name="data_explanation"></a>
-///
+Participants of this study were asked to perform four exercises that are usually used to examine movements when diagnosing a shoulder injury. These are: Abduction (AB), Anteflexion (AF), Retroflexion (RF) and Exo- and Endo-rotation Low (EL). During the AB-exercise, participants are asked to raise wrists, keeping their arms straight, to the highest point and then return to the original position. During the AF-exercise participants are instructed to extend their arms forwards and lift their wrists up to the highest they can. After raising their arms 180 degrees, the arms should return to their starting position. The RF-exercise is performed by pointing the arms backwards as far as possible and then retracting them. Lastly, the EL-exercise was being performed by having each participant extend out their elbows with their upper arms raised. By continuing from this start position, participants would extend their upper arms backwards while simultaneously rotating their shoulders.  
+
+The data set consists of four categories in which participants from Category 1 (n=30) have no injury. The participants from Category 2 (n=39), Category 3 (n=37), and Category 4 (n=28) have an increase of severity in injury. Since there are no labels for the specifications of the injuries, it is unknown whether the right or left shoulder has been injured. In addition to this, there are no labels that indicate what kind of shoulder injury the participant has in general.  
 
 ## Data visualization <a name="data_visualization"></a>
 ///
