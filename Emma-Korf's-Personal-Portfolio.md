@@ -243,7 +243,6 @@ Seeing that the Trello page was easy accessible for all member of the group and 
 
 <img src="https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Communication/trelloboard.png" width="640" height="350"/>
 
-
 </details>
 
 # Predictive Analysis <a name="predictive_analysis"></a>
@@ -338,13 +337,29 @@ Also it might be useful to clearly explain what the OR-ensemble is. The OR-ensem
 
 # Data preprocessing <a name="data_preprocessing"></a>
 ## Data exploration <a name="data_exploration"></a>
-///
+One of the first steps in the project, was to explore the data we had been given. 
+
+For rough cleaning of the data, two individuals are excluded due to the fact that some exercises were missing. Furthermore, three participants had the sensor that was meant to be placed on the sternum, placed on their back. This is in-consequent to the rest of the data and in no way was it possible to retrace where the position of the sternum was. So these patients also had to be excluded from the data set we actually worked with.
+
+Further along, while brainstorming and analyzing possible features, Beau wrote a very useful piece of code I have used quite a lot. It visualized the hyper parameter of the OR-ensemble, the factor. Not only that, but in gave an insight to the distribution of the data given that specific feature. When analyzing a feature, this was very helpful since it was clear if the control group data differed a lot from the rest of the data. If so, the feature would be a good candidate for the final selection, provided that the feature did not measure protocol. 
+
+This is a visual created by the 'Visualize factor' code written by Beau. As you can see the control group (the red dots) are very similar to each other and the means of the control group and the rest group differ quite a lot. This indicates a good feature.
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/visualize_factor.png)
+
+https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/visualize_factor1.png
 
 ## Data cleansing <a name="data_cleansing"></a>
-///
+After analyzing the data we received, we came to the conclusion that it was best to clean the data. We chosen to do this by hand, since the data set we received was small and fairly straight forward. Also it was important for a human eye to take a look at the scenarios in the data, because sometimes unexpected moves were made by the patient. It was easy for group members to recognize this, and take care of this in a way we wanted instead of letting an algorithm decide when to slice. 
+
+We noted the start and end-frame in a table. Most of the time the movements were executed multiple times in one capture, so all the start and end-frame of the movements were documented, per participant per exercise. I cleaned Category_1 and Category_2, Donna cleaned Category_3 and Jasmijn cleaned Category_4. This information is all stored in [this](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Frames_Cat_1_2_3_4.pdf) document.
+
+Danny used the tables filled with start and end-frames while slicing the original data. He wrote a script which take the start and end frames and slices when needed. Also, some movements made by specific patients seemed very unique. By taking a closer look at these specific people, we discovered that the sensors were interchanged. Seeing that the sensor number which is usually the sternum was programmed to be a constrained point in space the patients with differing sensor numbers made very unusual movements. Danny fixed this by manually changing the sensor numbers for those individuals. 
 
 ## Data preparation <a name="data_preparation"></a>
-///
+The data is transformed, scaled, because we observed that the range of motion differed a great deal between different exercises. Danny transformed the data by scaling the upper arms as 1.0, averaging per movement per patient. The quality of this approach is proven to be high, because we also tried a similar approach b transforming the data making the length of the forearm equal to 1.0. The outcomes of these two methods resembled each other well, which proves the upper arm == 1.0 to be a good approach.
+
+Outliers are removed as explained in the chapter Data exploration. And there were no missing values in our data set. Some participants did not complete all exercises, so those people were deleted from the data set. 
 
 ## Data explanation <a name="data_explanation"></a>
 ///
