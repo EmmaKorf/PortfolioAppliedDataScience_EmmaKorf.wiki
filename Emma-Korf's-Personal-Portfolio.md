@@ -293,17 +293,17 @@ Precision : 0.73 \
 Recall : 0.73 \
 Accuracy : 0.73 
 
-For the second model, the scores were less impressive. Seeing the Support Vector Machine divides the data among two groups the precision is terrible. Worse than a unbiased coin toss, which is just unacceptable in the medical field. Both the recall and accuracy of the SVM did not exceed the OR-ensemble, while the OR-ensemble still scores a precision of 1.0. The SVM did not stand a chance in this case, but the point we wanted to exaggerate by comparing the OR-ensemble to other methods is once again done. This time by showing that the results of the SVM model just do not compare to the quality of the OR-ensemble. 
+For the second model, the scores were less impressive. Seeing the Support Vector Machine divides the data among two groups, the precision is not great. Both the recall and accuracy of the SVM did not exceed the OR-ensemble, while the OR-ensemble still scores a precision of 1.0 (using the testdata). The SVM did not exceed the OR-ensemble, but the point we wanted to exaggerate by comparing the OR-ensemble to other methods is once again done. This time by showing that the results of the SVM model just do not compare to the quality of the OR-ensemble. 
 
 ## Visualizing the outcome of the model <a name="visualizing_the_outcome"></a>
 The hyper parameters of the model were tuned by visualizing the results (precision, recall and accuracy), among a range of values for the parameter C. 
 
 As can be seen in the '3, 4 vs 2'-plot, the optimal results are reached at a value of 10^0. Therefore, the hyper parameter for the model, which differentiates category 2, 3 and 4 from category 1, is set to C = 1. On the right, the values of the results peak at the value of 10^1, which is why the parameter is set to C = 10 for the model that differentiates category 3 and 4 from category 2.
 
-** 2, 3, 4 vs 1**
+**2, 3, 4 vs 1**
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/svc_results_train_234_1.png)
 
-** 3, 4 vs 2**
+**3, 4 vs 2**
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/linearSVC/svc_results_train_34_2.png)
 
 # Domain knowledge <a name="domain_knowledge"></a>
