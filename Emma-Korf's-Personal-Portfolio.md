@@ -116,10 +116,10 @@ Some of the most important results I received during the project were the follow
 The results of the feature selection were very satisfying. It was a lot of work to analyse all 279 features we started with, but after completing the selection the results of the OR-ensemble were impressing. This proved the time spent on selecting the right features, was well worth it. 
 
 **OR-ensemble 2-3-4/1** \
-f=1.45 \
+f=1.7 \
 Precision - 1.00 \
 Recall - 0.98 \
-Accuracy - 0.98 
+Accuracy - 0.99 
 
 The results of the linearSVC model were delightful too. After spending quite a lot of time on my own model, the precision, accuracy and recall scores were quite high compared to the other ensemble methods we researched and applied on our data. This verifies the quality of the chosen hyper parameters.
 
@@ -270,16 +270,28 @@ The model is trained using StratifiedKFold, because the data set was quite small
 The quality of the model can be evaluated by taking a look at the average of the precision, accuracy and recall of the model. The test set, which was set apart before the creation of the model, is used to test the model on unseen data. Three participants per category were excluded in the training and validating progress, which make up the test data. The same test data is used for the OR-ensemble, SVMs, and other ensembles we created.
 ***
 **2-3-4 / 1** \
+Results of the test data \
 Precision : 0.93 \
 Recall : 0.92 \
 Accuracy : 0.92 
 
+Results of the validation data \
+Precision : 0.87 \
+Recall : 0.88 \
+Accuracy : 0.88 
+
 The scores of the first model created were quite good. Acceptable results for in the medical field, resembling a trustworthy classifying method. The scores were less great than those of the OR-ensemble, with a precision of 1.0 and recall and accuracy of 0.98.
 ***
 **3-4 / 2** \
-Precision : 0.40 \
-Recall : 0.63 \
-Accuracy : 0.63 
+Results of the test data \
+Precision : 0.61 \
+Recall : 0.61 \
+Accuracy : 0.61 
+
+Results of the validation data \
+Precision : 0.73 \
+Recall : 0.73 \
+Accuracy : 0.73 
 
 For the second model, the scores were less impressive. Seeing the Support Vector Machine divides the data among two groups the precision is terrible. Worse than a unbiased coin toss, which is just unacceptable in the medical field. Both the recall and accuracy of the SVM did not exceed the OR-ensemble, while the OR-ensemble still scores a precision of 1.0. The SVM did not stand a chance in this case, but the point we wanted to exaggerate by comparing the OR-ensemble to other methods is once again done. This time by showing that the results of the SVM model just do not compare to the quality of the OR-ensemble. 
 
