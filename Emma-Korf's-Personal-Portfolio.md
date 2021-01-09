@@ -421,7 +421,9 @@ On Monday in the fourteenth week of the minor, I once again gave a presentation 
 ## Writing the paper <a name="paper"></a>
 While writing the paper I mainly focused on the Medical Justification and Calculations of the Feature Selection and the Future Research chapters. Jasmijn wrote the first version of the Medical Justification, and I completed it by altering the text where needed, organizing the content and improving the used language and structure of the sentences. I wrote the Calculations of the features myself and revised those myself. Other member of the group added comments if they had suggestions or commentary, which I implemented if needed. Same goes for the Future Research, which I wrote myself and altered where needed. \
 \
-Also I read the entire paper multiple times, adding comments, stating opportunities to improve the paper, along the way. I was quite thorough with reviewing the paragraphs, because a part of the project group would like to try to publish the paper in a journal if possible. The best version of what we can make, should represent us. That is why I am more critical than usual when reviewing not only others work, but also my own work.
+Also I read the entire paper multiple times, adding comments, stating opportunities to improve the paper, along the way. I was quite thorough with reviewing the paragraphs, because a part of the project group would like to try to publish the paper in a journal if possible. The best version of what we can make, should represent us. That is why I am more critical than usual when reviewing not only others work, but also my own work. \
+
+To view the most recent version of the paper: [Click here](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Paper_OrthoEyes_2020.pdf)
 
 ## Feedback <a name="feedback"></a>
 ### Received feedback from group members <a name="received_fb"></a>
