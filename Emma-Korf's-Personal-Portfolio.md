@@ -375,10 +375,12 @@ The data has been visualized in a lot of ways, to get a clear understanding of t
 <details>
    <summary>Click to view some examples</summary>
 
-Visualizing outcomes of experiments
+**Visualizing outcomes of experiments**
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_elbow_AB_1234_dropna_factor1.4.png)
 
-Visualizing values of features per category
+**Visualizing values of features per category**
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_vel_plot_cat1_pat1.png)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_vel_plot_cat2_pat19.png)
@@ -387,12 +389,14 @@ Visualizing values of features per category
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_vel_plot_cat4_pat1.png)
 
-Visualizing correlation between Euler angles (X) and the height of the elbows (for several patients)
+**Visualizing correlation between Euler angles (X) and the height of the elbows (for several patients)**
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/elleboog%20hoogte%20%2B%20schouder%20rotatie_pat1_cat1.png)
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/elleboog%20hoogte%20%2B%20schouder%20rotatie_pat4_cat1.png)
 
-Visualizing the results of a SVC model
+**Visualizing the optimal hyper parameter for the SVC model**
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/svc_results_train_34_2.png)
 
 Visualizing symmetry of the rotation in the shoulder (for each shoulder and each rotation matrix axis)
