@@ -351,27 +351,49 @@ This is a visual created by the 'Visualize factor' code written by Beau. As you 
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/visualize_factor1.png)
 
-The second example is not so great, due to the fact that the results for the control group were distributed among a larger range. To achieve a precision of 1.0 with this feature, the parameter should be set high. This automatically means, in this specific case, that there will not be many patients of the rest group that are classified by this feature. The added value of the feature will not be very big.
+The second example is not so great, due to the fact that the results for the control group were distributed among a larger range. To achieve a precision of 1.0 with this feature, the parameter should be set high. This automatically means that there will not be many patients of the rest group that are classified by this feature. The added value of the feature will not be very big.
 
 ## Data cleansing <a name="data_cleansing"></a>
-After analyzing the data we received, we came to the conclusion that it was best to clean the data. We chosen to do this by hand, since the data set we received was small and fairly straight forward. Also it was important for a human eye to take a look at the scenarios in the data, because sometimes unexpected moves were made by the patient. It was easy for group members to recognize this, and take care of this in a way we wanted instead of letting an algorithm decide when to slice. 
+After analyzing the data we received, we came to the conclusion that it was best to clean the data. We chose to do this by hand, since the data set we received was small and the cleaning it would be fairly straight forward. Also it was important for a human eye to take a look at the scenarios in the data, because sometimes unexpected moves were made by the patient. It was easy for group members to recognize this, and take care of this in a way we wanted, instead of letting an algorithm decide when to slice. 
 
 We noted the start and end-frame in a table. Most of the time the movements were executed multiple times in one capture, so all the start and end-frame of the movements were documented, per participant per exercise. I cleaned Category_1 and Category_2, Donna cleaned Category_3 and Jasmijn cleaned Category_4. This information is all stored in [this](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Frames_Cat_1_2_3_4.pdf) document.
 
-Danny used the tables filled with start and end-frames while slicing the original data. He wrote a script which take the start and end frames and slices when needed. Also, some movements made by specific patients seemed very unique. By taking a closer look at these specific people, we discovered that the sensors were interchanged. Seeing that the sensor number which is usually the sternum was programmed to be a constrained point in space the patients with differing sensor numbers made very unusual movements. Danny fixed this by manually changing the sensor numbers for those individuals. 
+Danny used the tables filled with start and end-frames while slicing the original data. He wrote a script which take the start and end frames and slices when needed. Also, some movements made by specific patients seemed very unique. By taking a closer look at these people, we discovered that the sensors were interchanged. Seeing that the sensor number which is usually the sternum was programmed to be a constrained point in space, the patients with differing sensor numbers made very unusual movements. Danny fixed this by manually changing the sensor numbers for those individuals. 
 
 ## Data preparation <a name="data_preparation"></a>
-The data is transformed, scaled, because we observed that the range of motion differed a great deal between different exercises. Danny transformed the data by scaling the upper arms as 1.0, averaging per movement per patient. The quality of this approach is proven to be high, because we also tried a similar approach b transforming the data making the length of the forearm equal to 1.0. The outcomes of these two methods resembled each other well, which proves the upper arm == 1.0 to be a good approach.
+The data is transformed, scaled, because we observed that the range of motion differed a great deal between different exercises. Danny transformed the data by scaling the upper arms as 1.0, averaging per movement per patient. The quality of this approach is proven to be high, because we also tried a similar approach by transforming the data, making the length of the forearm equal to 1.0 (carried out by Jasmijn and Donna). The outcomes of these two methods resembled each other well, which proves setting the length of the upper arm to 1.0 is a good approach.
 
-Outliers are removed as explained in the chapter Data exploration. And there were no missing values in our data set. Some participants did not complete all exercises, so those people were deleted from the data set. 
+Outliers are removed as explained in the chapter Data exploration. There were no missing values in our data set. Some participants did not complete all exercises, so those people were deleted from the data set. 
 
 ## Data explanation <a name="data_explanation"></a>
-Participants of this study were asked to perform four exercises that are usually used to examine movements when diagnosing a shoulder injury. These are: Abduction (AB), Anteflexion (AF), Retroflexion (RF) and Exo- and Endo-rotation Low (EL). During the AB-exercise, participants are asked to raise wrists, keeping their arms straight, to the highest point and then return to the original position. During the AF-exercise participants are instructed to extend their arms forwards and lift their wrists up to the highest they can. After raising their arms 180 degrees, the arms should return to their starting position. The RF-exercise is performed by pointing the arms backwards as far as possible and then retracting them. Lastly, the EL-exercise was being performed by having each participant extend out their elbows with their upper arms raised. By continuing from this start position, participants would extend their upper arms backwards while simultaneously rotating their shoulders.  
+Participants of this study were asked to perform four exercises that are usually used to examine movements, when diagnosing a shoulder injury. These are: Abduction (AB), Anteflexion (AF), Retroflexion (RF) and Exo- and Endo-rotation Low (EL). During the AB-exercise, participants are asked to raise wrists, keeping their arms straight, to the highest point and then return to the original position. During the AF-exercise participants are instructed to extend their arms forwards and lift their wrists up to the highest they can. After raising their arms 180 degrees, the arms should return to their starting position. The RF-exercise is performed by pointing the arms backwards as far as possible and then returning to the original position. Lastly, the EL-exercise is performed by having each participant arch their upper arm 45 degrees and moving the wrist back and forth, along the opposite plane.  
 
-The data set consists of four categories in which participants from Category 1 (n=30) have no injury. The participants from Category 2 (n=39), Category 3 (n=37), and Category 4 (n=28) have an increase of severity in injury. Since there are no labels for the specifications of the injuries, it is unknown whether the right or left shoulder has been injured. In addition to this, there are no labels that indicate what kind of shoulder injury the participant has in general.  
+The data set consists of four categories, where participants from Category 1 (n=30) have no injury. The participants from Category 2 (n=39), Category 3 (n=37), and Category 4 (n=28) have an increased severity shoulder injuries. Additionally, it is known that Category 3 and 4 have shoulder injuries, which consist of rotator cuff tears. 
 
 ## Data visualization <a name="data_visualization"></a>
-///
+The data has been visualized in a lot of ways, to get a clear understanding of the movements, categories, and distributions. All of the examples are created by me, but there are much more considering other group members made visualizations as well.
+<details>
+   <summary>Click to view some examples</summary>
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_elbow_AB_1234_dropna_factor1.4.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_vel_plot_cat1_pat1.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_vel_plot_cat2_pat19.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_vel_plot_cat3_pat12.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/acc_vel_plot_cat4_pat1.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/elleboog hoogte + schouder rotatie_pat1_cat1.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/elleboog hoogte + schouder rotatie_pat4_cat1.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/svc_results_train_34_2.png)
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/sym_rot_c1_p1.png)
+</details>
+
 
 # Communication <a name="communication"></a>
 ## Presentations <a name="presentations"></a>
