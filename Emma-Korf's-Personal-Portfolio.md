@@ -399,7 +399,8 @@ The data has been visualized in a lot of ways, to get a clear understanding of t
 
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/svc_results_train_34_2.png)
 
-Visualizing symmetry of the rotation in the shoulder (for each shoulder and each rotation matrix axis)
+**Visualizing symmetry of the rotation in the shoulder (for each shoulder and each rotation matrix axis)**
+
 ![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Code/vel%20and%20acc/sym_rot_c1_p1.png)
 </details>
 
