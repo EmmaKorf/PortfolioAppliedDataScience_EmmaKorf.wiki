@@ -261,7 +261,7 @@ In both the papers, the SVM gave compelling results. In paper [8] the size of th
 A similar model to the SVM, is the linearSVC model. These work mostly the same. The difference is that the linearSVC is capable of performing multi-class classification on a data set using a 'one vs rest' method. The SVM uses a 'one vs one' methodology and since the first kind of classification is wished in the case of our project, this is the model that I chosen to implement.
 
 ## Configuring a model <a name="configuring_a_model"></a>
-To compare the SVM and the OR-ensemble correctly, the SVM has to be in his optimal form which means that the hyper parameters need to be tuned. 
+To compare the LinearSCV and the OR-ensemble correctly, the SVC has to be in his optimal form which means that the hyper parameters need to be tuned. 
 First, the OR-ensemble separates Category_2, 3 and 4 from Category_1, which parts the patients from the non patients. Then, Category_3 and 4 are separated from Category_2. This means there are two OR-ensembles. Therefore there need to be two SVMs. The hyper parameters differ per model.
 
 ## Training a model <a name="training_a_model"></a>
