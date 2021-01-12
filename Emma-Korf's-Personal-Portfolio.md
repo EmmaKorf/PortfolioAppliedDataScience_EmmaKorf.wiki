@@ -187,6 +187,9 @@ Every Friday, after the stand up meeting, we held a retrospective. In the beginn
 Of course we also celebrated what was going great and discussed this as well. The retrospective was not only a time to discuss complaints, but also a time to view the progress and talk about the tasks that were completed. 
 
 ### Results
+
+![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Resultaten.png)
+
 The result of this project is a paper, where we explain the concept of our project, introduce a new ensemble method, show and discuss the results and compare those to other frequently used ensemble methods. The ensemble method we are presenting is perfected by adding appropriate features and tuning parameters. The results of the OR-ensemble when testing with the validation set are great, with a precision of 1.0. However when testing on the test set, which is twenty percent of the entire data set set aside at the start of the project, the results are less impressive. Category_3/4 and Category_2 scores quite low in comparison to the Random Forrest model. We think the OR-ensemble will generate better results when using a larger data set. In the chapter Results in the paper, we show both the results of the validation and test set, to prove a precision of 1.0 is achieved on the validation set. The people that are classified are patients, are actually patients. This saves time and money, for both the patient and the doctor. 
 
 The model groups all the data into category 2 (in this case, previous case: category 1) and picks out the individuals with a higher degree of injury. Due to this fact, no participant will be classified as having rotator cuff tears if they don't actually suffer from these tears. This means the model underestimates. This was a cautious choice, because this means there will never be a participant that needs to pay for scans while they turned out to not have needed them.  
@@ -230,8 +233,6 @@ For future research, it seems interesting to try to improve the results of the R
 The main conclusion we have drawn, is that the OR-ensemble is a dependable and interpretable model to classify patients. The results of the OR-ensemble are good, but not astonishingly great. It performs better than the LinearSVC model, Bagging and AdaBoost. The Random Forest model in our research performed better when trying to distinguish patient with or without rotator cuff tears. With a larger data set, it is highly plausible that the OR-ensemble will generate better results. \
 \
 In recent findings, we found that the Random Forest model outperforms the OR-ensemble in this case. We have not yet tested for statistical significance, because it may just be lucky for the RF model to guess the test data correctly. This is plausible since the test set is so incredibly small, compared to usual data set sizes. 
-
-![](https://github.com/EmmaKorf/PortfolioAppliedDataScience_EmmaKorf/blob/main/Paperwork/Resultaten.png)
 
 ## Planning <a name="planning"></a>
 To plan the project, we used a Trello-board and a basic long term planing.
